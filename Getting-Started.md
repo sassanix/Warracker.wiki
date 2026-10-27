@@ -24,6 +24,8 @@ docker compose up -d
 4. Open `http://localhost:8005` in your browser. The first account you
    create automatically becomes the admin.
 
+![Warranty list after first login](images/dashboard.png)
+
 Reference compose file (see the repository for the current version):
 
 ```yaml

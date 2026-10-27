@@ -13,6 +13,10 @@ instead of (or alongside) local file storage.
   warranty's product name, for example `<Product> - Invoice`,
   `<Product> - Manual`, or `<Product> - Claim document`.
 
+Example: a claim's Documents section showing local files and one document linked from Paperless-ngx:
+
+![Claim documents including a Paperless link](images/claim-documents.png)
+
 ## Access rules
 
 - Paperless documents are tracked per user: search results are scoped

@@ -38,6 +38,16 @@ Unraid users can install Warracker from Community Apps
 - [Security advisories](https://github.com/sassanix/Warracker/security/advisories)
 - [Community Apps listing](https://ca.unraid.net/apps/warracker-0pkvcdo0mizgxc)
 
+## Screenshots
+
+The warranty list, with search, filters, and days-remaining on each card:
+
+![Warranty list](images/dashboard.png)
+
+The status dashboard:
+
+![Status dashboard](https://github.com/user-attachments/assets/fca09073-7c34-4165-ad5c-86a03618ec87)
+
 ## About this wiki
 
 This wiki is maintained alongside the repository. The README remains

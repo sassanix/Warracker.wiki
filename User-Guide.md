@@ -16,6 +16,10 @@
 3. Optionally upload a receipt or other documentation.
 4. Click the **Add Warranty** button.
 
+The add form walks through Product, Warranty, Documents, Tags, and Summary steps:
+
+![Add New Warranty form](images/add-warranty.png)
+
 ## Managing warranties
 
 - Use the search box to filter warranties by product name, serial
@@ -39,12 +43,20 @@
 - **Status dashboard:** charts, statistics, Total Value (in your
   default currency), and CSV export of the filtered view.
 
+Example: a voided warranty (purple, Void) next to an active one:
+
+![Void warranty example](images/void-status.png)
+
 ## Claims
 
 Warranty claims are managed end-to-end with statuses, dates,
 resolutions, and full lifecycle visibility. Claims can carry
 documents: attach a file directly, or upload it to Paperless-ngx and
 link it.
+
+Example claim with attached documents, including one linked from Paperless-ngx:
+
+![Claim with documents](images/claim-documents.png)
 
 ## CSV import and export
 
