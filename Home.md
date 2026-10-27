@@ -46,7 +46,7 @@ The warranty list, with search, filters, and days-remaining on each card:
 
 The status dashboard:
 
-![Status dashboard](https://github.com/user-attachments/assets/fca09073-7c34-4165-ad5c-86a03618ec87)
+![Status dashboard](images/status-dashboard.png)
 
 ## About this wiki
 
