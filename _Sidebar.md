@@ -4,6 +4,7 @@
 - [Paperless-ngx](Paperless-ngx)
 - [Authentication](Authentication)
 - [Notifications](Notifications)
+- [Settings](Settings)
 - [Repository](https://github.com/sassanix/Warracker)
 - [Releases](https://github.com/sassanix/Warracker/releases)
 - [Changelog](https://github.com/sassanix/Warracker/blob/main/CHANGELOG.md)
