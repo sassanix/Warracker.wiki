@@ -54,6 +54,11 @@ Warracker is an open-source, self-hosted warranty tracker. It lets individuals a
   vulnerability.
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/code.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/code.svg" width="16" alt="code icon"></picture> **[Contributing](Contributing)** — how to contribute code
   and translations, and how to set up a development environment.
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/cubes.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/cubes.svg" width="16" alt="cubes icon"></picture> **[Proxmox](Proxmox)** — install with the community
+  helper script: one command creates an LXC and installs Warracker
+  in it, no Docker required.
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/hdd.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/hdd.svg" width="16" alt="hdd icon"></picture> **[TrueNAS](TrueNAS)** — install from the official
+  TrueNAS Apps catalog, or as a Custom App with the compose file.
 
 ## Getting started
 

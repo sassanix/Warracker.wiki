@@ -13,6 +13,8 @@
 - [Reverse Proxy](Reverse-Proxy)
 - [Security](Security)
 - [Contributing](Contributing)
+- [Proxmox](Proxmox)
+- [TrueNAS](TrueNAS)
 - [Repository](https://github.com/sassanix/Warracker)
 - [Releases](https://github.com/sassanix/Warracker/releases)
 - [Changelog](https://github.com/sassanix/Warracker/blob/main/CHANGELOG.md)
