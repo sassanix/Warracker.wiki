@@ -20,7 +20,7 @@ Example: a claim's Documents section showing local files and one document linked
 
 ![Claim documents including a Paperless link](images/claim-documents.png)
 
-## ⚙️ Setup
+## <img src="images/icons/cog.svg" width="20" alt="cog icon"> Setup
 
 In **Settings → Admin Settings → Paperless-ngx Integration**
 (admins only):
@@ -41,7 +41,7 @@ sections in the add/edit forms — the enabled flag is exposed to
 signed-in users through a dedicated status endpoint, so no admin
 action is needed per user.
 
-## 📄 Attaching Paperless documents to a warranty
+## <img src="images/icons/file-alt.svg" width="20" alt="file-alt icon"> Attaching Paperless documents to a warranty
 
 In the add/edit form's **Documents** tab, the Invoice and Manual
 sections gain a storage choice when the integration is enabled:
@@ -53,7 +53,7 @@ sections gain a storage choice when the integration is enabled:
 Either way, **Browse Paperless-ngx Documents** lets you link a
 document that already exists in Paperless-ngx instead of uploading.
 
-## 🔎 The Paperless document browser
+## <img src="images/icons/search.svg" width="20" alt="search icon"> The Paperless document browser
 
 Clicking **Browse Paperless-ngx Documents** opens the browser:
 
@@ -70,14 +70,14 @@ Clicking **Browse Paperless-ngx Documents** opens the browser:
   warranty. The linked document's name appears in the form, with a
   **×** to clear the selection.
 
-## 📎 Claim documents in Paperless-ngx
+## <img src="images/icons/paperclip.svg" width="20" alt="paperclip icon"> Claim documents in Paperless-ngx
 
 Claim documents work the same way: in a claim's Documents section,
 the **Upload file** dropdown offers uploading to Paperless-ngx when
 the integration is on, and the document is titled
 `<Product> - Claim document`.
 
-## 🔒 Access rules
+## <img src="images/icons/lock.svg" width="20" alt="lock icon"> Access rules
 
 - Paperless documents are **tracked per user**: search results are
   scoped to documents you own or already reference, and linking a

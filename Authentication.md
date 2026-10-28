@@ -1,6 +1,6 @@
 # Authentication
 
-## 🔑 The login page
+## <img src="images/icons/key.svg" width="20" alt="key icon"> The login page
 
 ![Login page](images/login.png)
 
@@ -17,7 +17,7 @@
   password reset uses a token emailed to you: request it, follow the
   link, set a new password.
 
-## 👤 Local accounts
+## <img src="images/icons/user.svg" width="20" alt="user icon"> Local accounts
 
 Warracker supports traditional username/password accounts. Passwords
 are stored hashed (bcrypt), and the login form accepts either your
@@ -31,7 +31,7 @@ username or your email address.
 - Admins can deactivate accounts (Edit User → Active Status off);
   deactivated users cannot sign in.
 
-## 🔐 OIDC single sign-on
+## <img src="images/icons/lock.svg" width="20" alt="lock icon"> OIDC single sign-on
 
 Warracker supports OIDC/SSO with providers such as Google, GitHub, and
 Keycloak. Configuration lives in
@@ -61,7 +61,7 @@ issuer, never on email alone — two accounts can't collide by sharing
 an email address, and a provider account is never auto-linked to an
 existing local account.
 
-## 👥 Roles at a glance
+## <img src="images/icons/users.svg" width="20" alt="users icon"> Roles at a glance
 
 | Role | Can do |
 | --- | --- |
@@ -69,7 +69,7 @@ existing local account.
 | **Admin** | Manage users and roles, change site settings (global view, OIDC, Paperless-ngx, site Apprise), view the audit trail. |
 | **User** | Manage their own warranties, claims, tags, and personal settings. With global view enabled, also *view* other users' warranties (read-only). |
 
-## 🌍 Global view
+## <img src="images/icons/globe.svg" width="20" alt="globe icon"> Global view
 
 When the admin enables **Global View** (Settings → Site Settings),
 authenticated users see every user's warranties — the intentional

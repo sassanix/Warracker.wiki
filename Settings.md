@@ -7,7 +7,7 @@ section header to expand or collapse it.
 
 ![Settings page, Account Settings section](images/settings.png)
 
-## 👤 Account Settings
+## <img src="images/icons/user.svg" width="20" alt="user icon"> Account Settings
 
 Your profile:
 
@@ -18,7 +18,7 @@ Your profile:
 - **Save Changes** — applies the edits. The header above the form
   shows "Editing Profile for: \<username\>" and your current email.
 
-## 🎛️ Preferences
+## <img src="images/icons/sliders-h.svg" width="20" alt="sliders-h icon"> Preferences
 
 - **Language** — your interface language. 20 are available: English,
   Français, Español, Deutsch, Italiano, Čeština, Nederlands, हिन्दी,
@@ -47,7 +47,7 @@ Your profile:
 Each preference section has its own save button — save the section
 after changing it.
 
-## 🔔 Notification Settings
+## <img src="images/icons/bell.svg" width="20" alt="bell icon"> Notification Settings
 
 - **Notification Channel** — how you want to be alerted:
   **Disabled**, **Email**, **Apprise**, or **Both**. Picking Email
@@ -69,21 +69,21 @@ after changing it.
   for the full mechanics, and the site-level Apprise days below for
   the threshold list.
 
-## 🔒 Security
+## <img src="images/icons/lock.svg" width="20" alt="lock icon"> Security
 
 **Change Password** — enter your **Current Password**, then the
 **New Password** twice (**New Password** and **Confirm New
 Password**), and save. A confirmation dialog tells you the password
 was updated.
 
-## ⚠️ Danger Zone
+## <img src="images/icons/exclamation-triangle.svg" width="20" alt="exclamation-triangle icon"> Danger Zone
 
 **Delete Account** — permanently deletes your account and *all* of
 its data (warranties, documents, claims, tags). A confirmation dialog
 asks you to confirm; this cannot be undone. Admins deleting *another*
 user do it from User Management instead (below).
 
-## 🛠️ Admin Settings (admins only)
+## <img src="images/icons/user-shield.svg" width="20" alt="user-shield icon"> Admin Settings (admins only)
 
 ![Admin Settings: Admin Actions and Site Settings](images/settings-admin.png)
 

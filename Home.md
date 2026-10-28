@@ -17,19 +17,19 @@ Warracker is an open-source, self-hosted warranty tracker. It lets individuals a
 
 ## What's in this wiki
 
-- 📖 **[Getting Started](Getting-Started)** — install with Docker
+- <img src="images/icons/rocket.svg" width="16" alt="rocket icon"> **[Getting Started](Getting-Started)** — install with Docker
   Compose or Unraid, and the first-run checklist.
-- 📘 **[User Guide](User-Guide)** — the full tour: every button on
+- <img src="images/icons/book-open.svg" width="16" alt="book-open icon"> **[User Guide](User-Guide)** — the full tour: every button on
   the dashboard, every field of the add/edit forms, cards, filters,
   views, tags, archiving, void status, claims, the status dashboard,
   and CSV import/export — with screenshots and tutorial GIFs.
-- 🔑 **[Authentication](Authentication)** — local accounts, OIDC
+- <img src="images/icons/key.svg" width="16" alt="key icon"> **[Authentication](Authentication)** — local accounts, OIDC
   single sign-on, roles, and the global view.
-- 🔔 **[Notifications](Notifications)** — email and Apprise alerts,
+- <img src="images/icons/bell.svg" width="16" alt="bell icon"> **[Notifications](Notifications)** — email and Apprise alerts,
   thresholds, and the notify-once rule.
-- 📄 **[Paperless-ngx](Paperless-ngx)** — setup, the document
+- <img src="images/icons/file-alt.svg" width="16" alt="file-alt icon"> **[Paperless-ngx](Paperless-ngx)** — setup, the document
   browser, and per-user access rules.
-- ⚙️ **[Settings](Settings)** — every setting explained: your
+- <img src="images/icons/cog.svg" width="16" alt="cog icon"> **[Settings](Settings)** — every setting explained: your
   preferences and notifications, plus the admin-only sections
   (site settings, OIDC, Paperless-ngx, site Apprise, audit trail,
   ownership transfer, user management).
@@ -72,3 +72,6 @@ The status dashboard:
 This wiki is maintained alongside the repository. The README remains
 the primary documentation; pages here expand on setup, configuration,
 and usage. Corrections and additions are welcome.
+
+Icons on this wiki are [Font Awesome Free](https://fontawesome.com/)
+(CC BY 4.0), matching the icons used in the application itself.
