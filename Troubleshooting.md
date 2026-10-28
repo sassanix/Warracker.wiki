@@ -1,4 +1,4 @@
-# <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/wrench.svg"><img src="images/icons/wrench.svg" width="24" alt="wrench icon"></picture> Troubleshooting
+# <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/wrench.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/wrench.svg" width="24" alt="wrench icon"></picture> Troubleshooting
 
 Start with the logs — most problems show up there:
 

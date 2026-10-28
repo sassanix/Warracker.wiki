@@ -1,4 +1,4 @@
-# <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/shield-alt.svg"><img src="images/icons/shield-alt.svg" width="24" alt="shield-alt icon"></picture> Security
+# <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/shield-alt.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/shield-alt.svg" width="24" alt="shield-alt icon"></picture> Security
 
 Warracker holds your purchase history, receipts, and documents, so a few habits matter more here than in a typical self-hosted app. This page collects them in one place.
 

@@ -1,4 +1,4 @@
-# <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/code.svg"><img src="images/icons/code.svg" width="24" alt="code icon"></picture> Contributing
+# <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/code.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/code.svg" width="24" alt="code icon"></picture> Contributing
 
 Warracker is open source (AGPL-3.0) and contributions are welcome — code, translations, documentation, and bug reports all count.
 

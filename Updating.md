@@ -1,4 +1,4 @@
-# <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/sync-alt.svg"><img src="images/icons/sync-alt.svg" width="24" alt="sync-alt icon"></picture> Updating
+# <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/sync-alt.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/sync-alt.svg" width="24" alt="sync-alt icon"></picture> Updating
 
 ## Before you update
 

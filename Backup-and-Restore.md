@@ -1,4 +1,4 @@
-# <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/database.svg"><img src="images/icons/database.svg" width="24" alt="database icon"></picture> Backup and Restore
+# <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/database.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/database.svg" width="24" alt="database icon"></picture> Backup and Restore
 
 Warracker stores data in two places, and a complete backup covers both:
 

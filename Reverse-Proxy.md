@@ -1,4 +1,4 @@
-# <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/server.svg"><img src="images/icons/server.svg" width="24" alt="server icon"></picture> Reverse Proxy
+# <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/server.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/server.svg" width="24" alt="server icon"></picture> Reverse Proxy
 
 A reverse proxy puts Warracker behind a proper domain with HTTPS — for example, `https://warracker.example.com` — instead of `http://your-server:8005`. This is the recommended setup for anything reachable beyond your home network.
 

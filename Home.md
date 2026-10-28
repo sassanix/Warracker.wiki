@@ -17,42 +17,42 @@ Warracker is an open-source, self-hosted warranty tracker. It lets individuals a
 
 ## What's in this wiki
 
-- <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/rocket.svg"><img src="images/icons/rocket.svg" width="16" alt="rocket icon"></picture> **[Getting Started](Getting-Started)** — install with Docker
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/rocket.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/rocket.svg" width="16" alt="rocket icon"></picture> **[Getting Started](Getting-Started)** — install with Docker
   Compose or Unraid, and the first-run checklist.
-- <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/book-open.svg"><img src="images/icons/book-open.svg" width="16" alt="book-open icon"></picture> **[User Guide](User-Guide)** — the full tour: every button on
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/book-open.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/book-open.svg" width="16" alt="book-open icon"></picture> **[User Guide](User-Guide)** — the full tour: every button on
   the dashboard, every field of the add/edit forms, cards, filters,
   views, tags, archiving, void status, claims, the status dashboard,
   and CSV import/export — with screenshots and tutorial GIFs.
-- <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/key.svg"><img src="images/icons/key.svg" width="16" alt="key icon"></picture> **[Authentication](Authentication)** — local accounts, OIDC
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/key.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/key.svg" width="16" alt="key icon"></picture> **[Authentication](Authentication)** — local accounts, OIDC
   single sign-on, roles, and the global view.
-- <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/bell.svg"><img src="images/icons/bell.svg" width="16" alt="bell icon"></picture> **[Notifications](Notifications)** — email and Apprise alerts,
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/bell.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/bell.svg" width="16" alt="bell icon"></picture> **[Notifications](Notifications)** — email and Apprise alerts,
   thresholds, and the notify-once rule.
-- <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/file-alt.svg"><img src="images/icons/file-alt.svg" width="16" alt="file-alt icon"></picture> **[Paperless-ngx](Paperless-ngx)** — setup, the document
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/file-alt.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/file-alt.svg" width="16" alt="file-alt icon"></picture> **[Paperless-ngx](Paperless-ngx)** — setup, the document
   browser, and per-user access rules.
-- <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/cog.svg"><img src="images/icons/cog.svg" width="16" alt="cog icon"></picture> **[Settings](Settings)** — every setting explained: your
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/cog.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/cog.svg" width="16" alt="cog icon"></picture> **[Settings](Settings)** — every setting explained: your
   preferences and notifications, plus the admin-only sections
   (site settings, OIDC, Paperless-ngx, site Apprise, audit trail,
   ownership transfer, user management).
-- <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/question-circle.svg"><img src="images/icons/question-circle.svg" width="16" alt="question-circle icon"></picture> **[FAQ](FAQ)** — the questions every new user asks,
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/question-circle.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/question-circle.svg" width="16" alt="question-circle icon"></picture> **[FAQ](FAQ)** — the questions every new user asks,
   answered in one place.
-- <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/wrench.svg"><img src="images/icons/wrench.svg" width="16" alt="wrench icon"></picture> **[Troubleshooting](Troubleshooting)** — when something
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/wrench.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/wrench.svg" width="16" alt="wrench icon"></picture> **[Troubleshooting](Troubleshooting)** — when something
   breaks: login and OIDC problems, missing notifications, empty
   Paperless browse, failed uploads, stale pages after an update.
-- <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/sliders-h.svg"><img src="images/icons/sliders-h.svg" width="16" alt="sliders-h icon"></picture> **[Configuration](Configuration)** — every environment
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/sliders-h.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/sliders-h.svg" width="16" alt="sliders-h icon"></picture> **[Configuration](Configuration)** — every environment
   variable, what it does, and its default, plus how the container
   fits together.
-- <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/database.svg"><img src="images/icons/database.svg" width="16" alt="database icon"></picture> **[Backup and Restore](Backup-and-Restore)** — what to back
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/database.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/database.svg" width="16" alt="database icon"></picture> **[Backup and Restore](Backup-and-Restore)** — what to back
   up (database, uploads, `.env`), how to automate it, and how to
   restore.
-- <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/sync-alt.svg"><img src="images/icons/sync-alt.svg" width="16" alt="sync-alt icon"></picture> **[Updating](Updating)** — how to update, which image tag
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/sync-alt.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/sync-alt.svg" width="16" alt="sync-alt icon"></picture> **[Updating](Updating)** — how to update, which image tag
   to use, and how to roll back safely.
-- <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/server.svg"><img src="images/icons/server.svg" width="16" alt="server icon"></picture> **[Reverse Proxy](Reverse-Proxy)** — Nginx, Caddy, and
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/server.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/server.svg" width="16" alt="server icon"></picture> **[Reverse Proxy](Reverse-Proxy)** — Nginx, Caddy, and
   Traefik examples for serving Warracker on your own domain with
   HTTPS.
-- <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/shield-alt.svg"><img src="images/icons/shield-alt.svg" width="16" alt="shield-alt icon"></picture> **[Security](Security)** — HTTPS, secrets, closing
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/shield-alt.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/shield-alt.svg" width="16" alt="shield-alt icon"></picture> **[Security](Security)** — HTTPS, secrets, closing
   registration, Global View trade-offs, and how to report a
   vulnerability.
-- <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/code.svg"><img src="images/icons/code.svg" width="16" alt="code icon"></picture> **[Contributing](Contributing)** — how to contribute code
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/code.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/code.svg" width="16" alt="code icon"></picture> **[Contributing](Contributing)** — how to contribute code
   and translations, and how to set up a development environment.
 
 ## Getting started

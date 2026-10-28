@@ -20,7 +20,7 @@ Example: a claim's Documents section showing local files and one document linked
 
 ![Claim documents including a Paperless link](images/claim-documents.png)
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/cog.svg"><img src="images/icons/cog.svg" width="20" alt="cog icon"></picture> Setup
+## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/cog.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/cog.svg" width="20" alt="cog icon"></picture> Setup
 
 In **Settings → Admin Settings → Paperless-ngx Integration**
 (admins only):
@@ -41,7 +41,7 @@ sections in the add/edit forms — the enabled flag is exposed to
 signed-in users through a dedicated status endpoint, so no admin
 action is needed per user.
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/file-alt.svg"><img src="images/icons/file-alt.svg" width="20" alt="file-alt icon"></picture> Attaching Paperless documents to a warranty
+## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/file-alt.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/file-alt.svg" width="20" alt="file-alt icon"></picture> Attaching Paperless documents to a warranty
 
 In the add/edit form's **Documents** tab, the Invoice and Manual
 sections gain a storage choice when the integration is enabled:
@@ -53,7 +53,7 @@ sections gain a storage choice when the integration is enabled:
 Either way, **Browse Paperless-ngx Documents** lets you link a
 document that already exists in Paperless-ngx instead of uploading.
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/search.svg"><img src="images/icons/search.svg" width="20" alt="search icon"></picture> The Paperless document browser
+## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/search.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/search.svg" width="20" alt="search icon"></picture> The Paperless document browser
 
 Clicking **Browse Paperless-ngx Documents** opens the browser:
 
@@ -70,14 +70,14 @@ Clicking **Browse Paperless-ngx Documents** opens the browser:
   warranty. The linked document's name appears in the form, with a
   **×** to clear the selection.
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/paperclip.svg"><img src="images/icons/paperclip.svg" width="20" alt="paperclip icon"></picture> Claim documents in Paperless-ngx
+## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/paperclip.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/paperclip.svg" width="20" alt="paperclip icon"></picture> Claim documents in Paperless-ngx
 
 Claim documents work the same way: in a claim's Documents section,
 the **Upload file** dropdown offers uploading to Paperless-ngx when
 the integration is on, and the document is titled
 `<Product> - Claim document`.
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/lock.svg"><img src="images/icons/lock.svg" width="20" alt="lock icon"></picture> Access rules
+## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/lock.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/lock.svg" width="20" alt="lock icon"></picture> Access rules
 
 - Paperless documents are **tracked per user**: search results are
   scoped to documents you own or already reference, and linking a

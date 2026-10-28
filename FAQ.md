@@ -1,4 +1,4 @@
-# <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/question-circle.svg"><img src="images/icons/question-circle.svg" width="24" alt="question-circle icon"></picture> Frequently Asked Questions
+# <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/question-circle.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/question-circle.svg" width="24" alt="question-circle icon"></picture> Frequently Asked Questions
 
 ## What is Warracker?
 

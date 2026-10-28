@@ -5,7 +5,7 @@ deadline never sneaks up on you. There are two delivery channels,
 configured per user in **Settings → Notification Settings**, plus
 site-wide Apprise settings for admins.
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/envelope.svg"><img src="images/icons/envelope.svg" width="20" alt="envelope icon"></picture> Email notifications
+## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/envelope.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/envelope.svg" width="20" alt="envelope icon"></picture> Email notifications
 
 Set **Notification Channel** to **Email** (or **Both**) in your
 Notification Settings. Then choose:
@@ -22,7 +22,7 @@ notification emails are built from the admin's **Email Base URL**
 (Site Settings), so make sure it points at your public Warracker
 address.
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/bullhorn.svg"><img src="images/icons/bullhorn.svg" width="20" alt="bullhorn icon"></picture> Apprise notifications (100+ services)
+## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/bullhorn.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/bullhorn.svg" width="20" alt="bullhorn icon"></picture> Apprise notifications (100+ services)
 
 Set **Notification Channel** to **Apprise** (or **Both**) for push
 alerts via [Apprise](https://github.com/caronc/apprise) — Discord,
@@ -43,7 +43,7 @@ Admins also configure **site-wide** Apprise in
   or Monthly.
 - **Message Title Prefix** — default `[Warracker]`.
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/check-circle.svg"><img src="images/icons/check-circle.svg" width="20" alt="check-circle icon"></picture> Notify once per threshold
+## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/check-circle.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/check-circle.svg" width="20" alt="check-circle icon"></picture> Notify once per threshold
 
 This is the key behavior to understand: **each expiry threshold
 notifies exactly once per warranty, per channel**. If a warranty is
@@ -58,7 +58,7 @@ site-wide Apprise, the thresholds are the Notification Days list
 active, so it is included in the expiring-soon alerts, not treated as
 already gone.
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/vial.svg"><img src="images/icons/vial.svg" width="20" alt="vial icon"></picture> Testing that alerts work
+## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/vial.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/vial.svg" width="20" alt="vial icon"></picture> Testing that alerts work
 
 - **Send Warranty Notifications** (Admin Actions in Settings) runs
   the notification job on demand — use it after changing settings to

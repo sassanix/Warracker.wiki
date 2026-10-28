@@ -1,4 +1,4 @@
-# <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/sliders-h.svg"><img src="images/icons/sliders-h.svg" width="24" alt="sliders-h icon"></picture> Configuration
+# <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/sliders-h.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/sliders-h.svg" width="24" alt="sliders-h icon"></picture> Configuration
 
 Warracker has two layers of configuration:
 
