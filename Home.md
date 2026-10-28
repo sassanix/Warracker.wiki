@@ -17,19 +17,19 @@ Warracker is an open-source, self-hosted warranty tracker. It lets individuals a
 
 ## What's in this wiki
 
-- <img src="images/icons/rocket.svg" width="16" alt="rocket icon"> **[Getting Started](Getting-Started)** — install with Docker
+- <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/rocket.svg"><img src="images/icons/rocket.svg" width="16" alt="rocket icon"></picture> **[Getting Started](Getting-Started)** — install with Docker
   Compose or Unraid, and the first-run checklist.
-- <img src="images/icons/book-open.svg" width="16" alt="book-open icon"> **[User Guide](User-Guide)** — the full tour: every button on
+- <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/book-open.svg"><img src="images/icons/book-open.svg" width="16" alt="book-open icon"></picture> **[User Guide](User-Guide)** — the full tour: every button on
   the dashboard, every field of the add/edit forms, cards, filters,
   views, tags, archiving, void status, claims, the status dashboard,
   and CSV import/export — with screenshots and tutorial GIFs.
-- <img src="images/icons/key.svg" width="16" alt="key icon"> **[Authentication](Authentication)** — local accounts, OIDC
+- <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/key.svg"><img src="images/icons/key.svg" width="16" alt="key icon"></picture> **[Authentication](Authentication)** — local accounts, OIDC
   single sign-on, roles, and the global view.
-- <img src="images/icons/bell.svg" width="16" alt="bell icon"> **[Notifications](Notifications)** — email and Apprise alerts,
+- <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/bell.svg"><img src="images/icons/bell.svg" width="16" alt="bell icon"></picture> **[Notifications](Notifications)** — email and Apprise alerts,
   thresholds, and the notify-once rule.
-- <img src="images/icons/file-alt.svg" width="16" alt="file-alt icon"> **[Paperless-ngx](Paperless-ngx)** — setup, the document
+- <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/file-alt.svg"><img src="images/icons/file-alt.svg" width="16" alt="file-alt icon"></picture> **[Paperless-ngx](Paperless-ngx)** — setup, the document
   browser, and per-user access rules.
-- <img src="images/icons/cog.svg" width="16" alt="cog icon"> **[Settings](Settings)** — every setting explained: your
+- <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/cog.svg"><img src="images/icons/cog.svg" width="16" alt="cog icon"></picture> **[Settings](Settings)** — every setting explained: your
   preferences and notifications, plus the admin-only sections
   (site settings, OIDC, Paperless-ngx, site Apprise, audit trail,
   ownership transfer, user management).

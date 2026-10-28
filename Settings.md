@@ -7,7 +7,7 @@ section header to expand or collapse it.
 
 ![Settings page, Account Settings section](images/settings.png)
 
-## <img src="images/icons/user.svg" width="20" alt="user icon"> Account Settings
+## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/user.svg"><img src="images/icons/user.svg" width="20" alt="user icon"></picture> Account Settings
 
 Your profile:
 
@@ -18,7 +18,7 @@ Your profile:
 - **Save Changes** — applies the edits. The header above the form
   shows "Editing Profile for: \<username\>" and your current email.
 
-## <img src="images/icons/sliders-h.svg" width="20" alt="sliders-h icon"> Preferences
+## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/sliders-h.svg"><img src="images/icons/sliders-h.svg" width="20" alt="sliders-h icon"></picture> Preferences
 
 - **Language** — your interface language. 20 are available: English,
   Français, Español, Deutsch, Italiano, Čeština, Nederlands, हिन्दी,
@@ -47,7 +47,7 @@ Your profile:
 Each preference section has its own save button — save the section
 after changing it.
 
-## <img src="images/icons/bell.svg" width="20" alt="bell icon"> Notification Settings
+## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/bell.svg"><img src="images/icons/bell.svg" width="20" alt="bell icon"></picture> Notification Settings
 
 - **Notification Channel** — how you want to be alerted:
   **Disabled**, **Email**, **Apprise**, or **Both**. Picking Email
@@ -69,21 +69,21 @@ after changing it.
   for the full mechanics, and the site-level Apprise days below for
   the threshold list.
 
-## <img src="images/icons/lock.svg" width="20" alt="lock icon"> Security
+## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/lock.svg"><img src="images/icons/lock.svg" width="20" alt="lock icon"></picture> Security
 
 **Change Password** — enter your **Current Password**, then the
 **New Password** twice (**New Password** and **Confirm New
 Password**), and save. A confirmation dialog tells you the password
 was updated.
 
-## <img src="images/icons/exclamation-triangle.svg" width="20" alt="exclamation-triangle icon"> Danger Zone
+## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/exclamation-triangle.svg"><img src="images/icons/exclamation-triangle.svg" width="20" alt="exclamation-triangle icon"></picture> Danger Zone
 
 **Delete Account** — permanently deletes your account and *all* of
 its data (warranties, documents, claims, tags). A confirmation dialog
 asks you to confirm; this cannot be undone. Admins deleting *another*
 user do it from User Management instead (below).
 
-## <img src="images/icons/user-shield.svg" width="20" alt="user-shield icon"> Admin Settings (admins only)
+## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/user-shield.svg"><img src="images/icons/user-shield.svg" width="20" alt="user-shield icon"></picture> Admin Settings (admins only)
 
 ![Admin Settings: Admin Actions and Site Settings](images/settings-admin.png)
 

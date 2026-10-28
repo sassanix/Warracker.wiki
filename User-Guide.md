@@ -1,6 +1,6 @@
 # User Guide
 
-## <img src="images/icons/compass.svg" width="20" alt="compass icon"> Header and navigation
+## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/compass.svg"><img src="images/icons/compass.svg" width="20" alt="compass icon"></picture> Header and navigation
 
 Every page shares the same header:
 
@@ -16,7 +16,7 @@ Every page shares the same header:
 When you are signed out, the header instead shows **Login** and
 **Register** buttons.
 
-## <img src="images/icons/users.svg" width="20" alt="users icon"> Accounts and roles
+## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/users.svg"><img src="images/icons/users.svg" width="20" alt="users icon"></picture> Accounts and roles
 
 - The **first account created** in the system automatically becomes the
   **owner** and an **admin**. The owner has ultimate control (including
@@ -28,7 +28,7 @@ When you are signed out, the header instead shows **Login** and
   warranties (read-only for warranties they don't own). Claim documents
   and "other" documents stay owner/admin-only even in global view.
 
-## <img src="images/icons/plus.svg" width="20" alt="plus icon"> Adding a warranty
+## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/plus.svg"><img src="images/icons/plus.svg" width="20" alt="plus icon"></picture> Adding a warranty
 
 Click **Add New Warranty** (blue button, top right of the list). The
 form walks through five tabs — click a tab directly, or use
@@ -99,7 +99,7 @@ Watch the whole flow:
 
 ![Adding a warranty, start to finish](images/add-warranty.gif)
 
-## <img src="images/icons/edit.svg" width="20" alt="edit icon"> Editing a warranty
+## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/edit.svg"><img src="images/icons/edit.svg" width="20" alt="edit icon"></picture> Editing a warranty
 
 Click the **pencil (Edit)** icon on a card. The edit form has the same
 five tabs as the add form, pre-filled, plus per-document
@@ -109,7 +109,7 @@ to apply, or **Cancel** to discard.
 
 ![Edit warranty form](images/edit-warranty.png)
 
-## <img src="images/icons/th-large.svg" width="20" alt="th-large icon"> Warranty cards — what you see, and what each button does
+## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/th-large.svg"><img src="images/icons/th-large.svg" width="20" alt="th-large icon"></picture> Warranty cards — what you see, and what each button does
 
 Each card shows: the product name, **Age** (time since purchase),
 **Warranty** (duration), **Warranty Ends** (expiration date),
@@ -135,14 +135,14 @@ The icons in the card header, left to right (in the Archived filter view, Archiv
 
 | Icon | Button | What it does |
 | --- | --- | --- |
-| <img src="images/icons/clipboard-list.svg" width="16" alt="clipboard-list icon"> | **Claims** | Opens the warranty's claims (see Claims below). |
-| <img src="images/icons/edit.svg" width="16" alt="edit icon"> | **Edit** | Opens the edit form. |
-| <img src="images/icons/archive.svg" width="16" alt="archive icon"> | **Archive** | Asks for confirmation, then archives the warranty. Archived items are not deleted; use the Archived filter to find them again. |
-| <img src="images/icons/box-open.svg" width="16" alt="box-open icon"> | **Unarchive** (archived view) | In the Archived filter view, the archive button becomes Unarchive, restoring the warranty to the main list. |
-| <img src="images/icons/ban.svg" width="16" alt="ban icon"> | **Void / Unvoid** | Marks the warranty void (or restores a voided one). Voiding never changes the expiration date. |
-| <img src="images/icons/trash.svg" width="16" alt="trash icon"> | **Delete** | Asks for confirmation ("Are you sure? This action cannot be undone") and permanently deletes the warranty and its documents. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/clipboard-list.svg"><img src="images/icons/clipboard-list.svg" width="16" alt="clipboard-list icon"></picture> | **Claims** | Opens the warranty's claims (see Claims below). |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/edit.svg"><img src="images/icons/edit.svg" width="16" alt="edit icon"></picture> | **Edit** | Opens the edit form. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/archive.svg"><img src="images/icons/archive.svg" width="16" alt="archive icon"></picture> | **Archive** | Asks for confirmation, then archives the warranty. Archived items are not deleted; use the Archived filter to find them again. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/box-open.svg"><img src="images/icons/box-open.svg" width="16" alt="box-open icon"></picture> | **Unarchive** (archived view) | In the Archived filter view, the archive button becomes Unarchive, restoring the warranty to the main list. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/ban.svg"><img src="images/icons/ban.svg" width="16" alt="ban icon"></picture> | **Void / Unvoid** | Marks the warranty void (or restores a voided one). Voiding never changes the expiration date. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/trash.svg"><img src="images/icons/trash.svg" width="16" alt="trash icon"></picture> | **Delete** | Asks for confirmation ("Are you sure? This action cannot be undone") and permanently deletes the warranty and its documents. |
 
-## <img src="images/icons/search.svg" width="20" alt="search icon"> Searching, filtering, and sorting
+## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/search.svg"><img src="images/icons/search.svg" width="20" alt="search icon"></picture> Searching, filtering, and sorting
 
 Above the list, left to right:
 
@@ -173,7 +173,7 @@ warranties only:
 
 ![Filtering to void warranties](images/filter-void.gif)
 
-## <img src="images/icons/tags.svg" width="20" alt="tags icon"> Organizing
+## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/tags.svg"><img src="images/icons/tags.svg" width="20" alt="tags icon"></picture> Organizing
 
 ### Tags
 
@@ -228,7 +228,7 @@ Example: a voided warranty (purple, Void) next to an active one:
 
 ![Void warranty example](images/void-status.png)
 
-## <img src="images/icons/clipboard-list.svg" width="20" alt="clipboard-list icon"> Claims
+## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/clipboard-list.svg"><img src="images/icons/clipboard-list.svg" width="20" alt="clipboard-list icon"></picture> Claims
 
 Click the **document (Claims)** icon on a card. The claims window
 shows the warranty (name, vendor, expiration, days remaining) and its
@@ -269,12 +269,12 @@ Each claim has a **Documents** section:
   other claim documents, they are visible only to the warranty's
   owner and admins, even in global view.
 
-## <img src="images/icons/chart-pie.svg" width="20" alt="chart-pie icon"> Status dashboard
+## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/chart-pie.svg"><img src="images/icons/chart-pie.svg" width="20" alt="chart-pie icon"></picture> Status dashboard
 
 Open it from the header's **Status** link. It shows:
 
 - **Stat cards** — Active, Expiring Soon, Expired, Total, Archived,
-  and Void counts, plus **Total Value**. Clicking the **<img src="images/icons/info-circle.svg" width="14" alt="info-circle icon">** on Total
+  and Void counts, plus **Total Value**. Clicking the **<picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/info-circle.svg"><img src="images/icons/info-circle.svg" width="14" alt="info-circle icon"></picture>** on Total
   Value explains the rule: the sum of purchase prices of warranties
   that aren't archived or voided, counted in your default currency.
   Warranties with no currency set use your default currency;
@@ -292,7 +292,7 @@ Open it from the header's **Status** link. It shows:
 
 ![Status dashboard](images/status-dashboard.png)
 
-## <img src="images/icons/file-csv.svg" width="20" alt="file-csv icon"> CSV import and export
+## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/file-csv.svg"><img src="images/icons/file-csv.svg" width="20" alt="file-csv icon"></picture> CSV import and export
 
 **Data** (database icon) in the toolbar has two options:
 
@@ -305,7 +305,7 @@ Open it from the header's **Status** link. It shows:
   README](https://github.com/sassanix/Warracker#usage).
 - **Export** — downloads your warranties as a CSV file.
 
-## <img src="images/icons/globe.svg" width="20" alt="globe icon"> Languages
+## <picture><source media="(prefers-color-scheme: dark)" srcset="images/icons/dark/globe.svg"><img src="images/icons/globe.svg" width="20" alt="globe icon"></picture> Languages
 
 The interface is available in 20 languages, switched from
 **Settings → Preferences → Language**. Warranty data itself (product
