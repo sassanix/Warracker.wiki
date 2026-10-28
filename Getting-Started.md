@@ -2,7 +2,8 @@
 
 ## Prerequisites
 
-- Docker and Docker Compose installed on your system.
+- Docker and Docker Compose installed on your system (not needed
+  for the Unraid, Proxmox, or TrueNAS routes below).
 - A PostgreSQL database. The compose file below includes one; if you
   run Warracker standalone, install a PostgreSQL container first,
   create a database and user, then point `DB_HOST`, `DB_NAME`,
@@ -68,6 +69,15 @@ points at `ghcr.io/sassanix/warracker/main:latest`. As with any
 install, Warracker requires a PostgreSQL database: install a
 PostgreSQL container first, create a database and user, then point the
 `DB_HOST`, `DB_NAME`, `DB_USER`, and `DB_PASSWORD` variables at it.
+
+## Install on Proxmox or TrueNAS
+
+- **Proxmox VE** — use the community helper script, which creates an
+  LXC container and installs Warracker without Docker. Full steps:
+  [Proxmox](Proxmox).
+- **TrueNAS SCALE** — install from the official TrueNAS Apps catalog
+  (Apps → Discover Apps), or as a Custom App with the compose file.
+  Full steps: [TrueNAS](TrueNAS).
 
 ## After installing
 

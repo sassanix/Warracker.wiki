@@ -18,7 +18,8 @@ Warracker is an open-source, self-hosted warranty tracker. It lets individuals a
 ## What's in this wiki
 
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/rocket.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/rocket.svg" width="16" alt="rocket icon"></picture> **[Getting Started](Getting-Started)** — install with Docker
-  Compose or Unraid, and the first-run checklist.
+  Compose, Unraid, Proxmox, or TrueNAS, and the first-run
+  checklist.
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/book-open.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/book-open.svg" width="16" alt="book-open icon"></picture> **[User Guide](User-Guide)** — the full tour: every button on
   the dashboard, every field of the add/edit forms, cards, filters,
   views, tags, archiving, void status, claims, the status dashboard,
