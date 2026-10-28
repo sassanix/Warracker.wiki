@@ -15,6 +15,25 @@ Warracker is an open-source, self-hosted warranty tracker. It lets individuals a
 - CSV import and export covering every field, so a re-import restores data exactly
 - 20 interface languages
 
+## What's in this wiki
+
+- 📖 **[Getting Started](Getting-Started)** — install with Docker
+  Compose or Unraid, and the first-run checklist.
+- 📘 **[User Guide](User-Guide)** — the full tour: every button on
+  the dashboard, every field of the add/edit forms, cards, filters,
+  views, tags, archiving, void status, claims, the status dashboard,
+  and CSV import/export — with screenshots and tutorial GIFs.
+- 🔑 **[Authentication](Authentication)** — local accounts, OIDC
+  single sign-on, roles, and the global view.
+- 🔔 **[Notifications](Notifications)** — email and Apprise alerts,
+  thresholds, and the notify-once rule.
+- 📄 **[Paperless-ngx](Paperless-ngx)** — setup, the document
+  browser, and per-user access rules.
+- ⚙️ **[Settings](Settings)** — every setting explained: your
+  preferences and notifications, plus the admin-only sections
+  (site settings, OIDC, Paperless-ngx, site Apprise, audit trail,
+  ownership transfer, user management).
+
 ## Getting started
 
 The fastest way to run Warracker is Docker Compose. See the

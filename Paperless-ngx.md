@@ -1,7 +1,9 @@
 # Paperless-ngx Integration
 
 Warracker can store and manage documents directly in Paperless-ngx,
-instead of (or alongside) local file storage.
+instead of (or alongside) local file storage. Invoices, manuals,
+product photos, and claim documents can all live in Paperless-ngx and
+stay linked to the right warranty.
 
 ## What it does
 
@@ -11,25 +13,85 @@ instead of (or alongside) local file storage.
   documents to a warranty.
 - Documents uploaded through Warracker are titled after the
   warranty's product name, for example `<Product> - Invoice`,
-  `<Product> - Manual`, or `<Product> - Claim document`.
+  `<Product> - Manual`, or `<Product> - Claim document` — so they are
+  easy to find later in Paperless-ngx itself.
 
 Example: a claim's Documents section showing local files and one document linked from Paperless-ngx:
 
 ![Claim documents including a Paperless link](images/claim-documents.png)
 
-## Access rules
+## ⚙️ Setup
 
-- Paperless documents are tracked per user: search results are scoped
-  to documents you own or already reference, and linking a document
-  owned by someone else is rejected.
-- Claim documents and "other" documents are owner/admin-only, even
-  when the global warranty view is enabled.
-- The Paperless debug endpoints are admin-only.
+In **Settings → Admin Settings → Paperless-ngx Integration**
+(admins only):
 
-## Setup
+1. **Enable Paperless-ngx Integration** — turns the feature on.
+2. **Paperless-ngx URL** — your Paperless-ngx instance address.
+3. **API Token** — generate it in Paperless-ngx under
+   Settings → API Tokens, and paste it here.
+4. **View Documents in Warracker** — on: Paperless documents open
+   inside Warracker; off: they open in the Paperless-ngx UI.
+5. Verify with **Connection Testing**: **Test Connection**
+   (reachability + credentials), **Debug Config** (what Warracker
+   thinks is configured), and **Test Upload** (push a test document
+   through). All three are admin-only.
 
-Connect Warracker to Paperless-ngx from the admin settings with your
-Paperless-ngx URL and API token. The Paperless enabled flag is also
-available to signed-in users through a dedicated status endpoint, so
-non-admin users see the browse and link sections once the integration
-is enabled.
+Once enabled, non-admin users automatically see the browse and link
+sections in the add/edit forms — the enabled flag is exposed to
+signed-in users through a dedicated status endpoint, so no admin
+action is needed per user.
+
+## 📄 Attaching Paperless documents to a warranty
+
+In the add/edit form's **Documents** tab, the Invoice and Manual
+sections gain a storage choice when the integration is enabled:
+
+- **Store Locally** — the classic upload, kept on Warracker's disk.
+- **Store in Paperless-ngx** — uploads the file to Paperless-ngx
+  (titled `<Product> - Invoice` / `<Product> - Manual`) and links it.
+
+Either way, **Browse Paperless-ngx Documents** lets you link a
+document that already exists in Paperless-ngx instead of uploading.
+
+## 🔎 The Paperless document browser
+
+Clicking **Browse Paperless-ngx Documents** opens the browser:
+
+![Paperless document browser](images/paperless-browser.png)
+
+- **Search documents by title, content, or tags** + **Search** —
+  full-text search across your Paperless-ngx library.
+- **Show All** — lists everything (within your access scope, below).
+- **All Document Types** — filter to PDF Documents, Images, or
+  Archives.
+- **All Tags** — filter by Paperless-ngx tag.
+- **Previous / Next** — pages through results.
+- Select a document, then **Select Document** to link it to the
+  warranty. The linked document's name appears in the form, with a
+  **×** to clear the selection.
+
+## 📎 Claim documents in Paperless-ngx
+
+Claim documents work the same way: in a claim's Documents section,
+the **Upload file** dropdown offers uploading to Paperless-ngx when
+the integration is on, and the document is titled
+`<Product> - Claim document`.
+
+## 🔒 Access rules
+
+- Paperless documents are **tracked per user**: search results are
+  scoped to documents you own or already reference, and linking a
+  document owned by someone else is rejected (a `403` error).
+- The **first user to link** a document nobody owns or references
+  yet becomes its owner in Warracker.
+- **Admins are unscoped** — they see the whole Paperless-ngx
+  library.
+- **Claim documents and "other" documents are owner/admin-only**,
+  even when the global warranty view is enabled — global view never
+  exposes another user's claim files.
+- The Paperless **debug endpoints are admin-only**.
+
+One honest limitation: a Paperless-ngx document that was never
+uploaded or linked through Warracker can be claimed by the first
+Warracker user who links it. Fully closing that gap needs per-user
+Paperless-ngx tokens, which is a planned feature, not yet built.

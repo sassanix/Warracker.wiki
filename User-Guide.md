@@ -1,70 +1,311 @@
 # User Guide
 
-## Accounts and roles
+## 🧭 Header and navigation
 
-- The first account created in the system automatically becomes the
-  admin account.
-- The admin can manage other users, assign roles, and has full system
-  permissions.
-- Regular users can only manage their own warranties unless granted
-  additional privileges by the admin.
+Every page shares the same header:
 
-## Adding a warranty
+- **Warracker logo** (left) — the app home.
+- **Home** (house icon) — your warranty list.
+- **Status** (chart icon) — the status dashboard (see below).
+- **User menu** (top right, your username) — opens **Settings** (your
+  preferences, notifications, and, for admins, the admin sections),
+  **About** (version and project info), and **Logout**.
+- **Mobile menu** (hamburger icon, small screens) — the same navigation
+  in a slide-out panel.
 
-1. Click **Add Warranty** and fill in the product details.
-2. Enter the purchase date and warranty duration.
-3. Optionally upload a receipt or other documentation.
-4. Click the **Add Warranty** button.
+When you are signed out, the header instead shows **Login** and
+**Register** buttons.
 
-The add form walks through Product, Warranty, Documents, Tags, and Summary steps:
+## 👤 Accounts and roles
+
+- The **first account created** in the system automatically becomes the
+  **owner** and an **admin**. The owner has ultimate control (including
+  transferring ownership, see [Settings](Settings)).
+- **Admins** manage other users, assign roles, and configure the site
+  (global view, OIDC, Paperless-ngx, site-wide Apprise).
+- **Regular users** manage only their own warranties, unless the admin
+  enables the global view — then they can also *see* other users'
+  warranties (read-only for warranties they don't own). Claim documents
+  and "other" documents stay owner/admin-only even in global view.
+
+## ➕ Adding a warranty
+
+Click **Add New Warranty** (blue button, top right of the list). The
+form walks through five tabs — click a tab directly, or use
+**Previous** / **Next** to step through. The **×** closes without
+saving.
 
 ![Add New Warranty form](images/add-warranty.png)
 
-## Managing warranties
+### Tab 1 — Product (box icon)
 
-- Use the search box to filter warranties by product name, serial
-  number, vendor, tags, and more.
-- Click the edit icon to modify warranty details.
-- Click the delete icon to remove a warranty.
-- A warranty that expires today is still counted as active (not
-  expired) across the dashboard, warranty lists, and expiry
-  notifications.
+- **Product Name** (required) — the product, e.g. "Bosch Dishwasher".
+- **Product URL** (optional) — a link to the product page.
+- **Serial Numbers** — one or more; **Add another serial number** adds
+  another field. Serials are searchable.
+- **Model Number** (optional) — e.g. "SM-G991U1".
+- **Vendor** (optional) — where you bought it, e.g. "Amazon". Vendors
+  appear in the Filter dropdown and on the card.
 
-## Organizing
+### Tab 2 — Warranty (shield icon)
 
-- **Tags:** organize warranties with custom tags, including
-  admin-managed and user-specific tags.
-- **Archiving:** archive expired or unused warranties while keeping
-  the records accessible.
-- **Void status:** a warranty can be marked void when its conditions
-  are broken before the expiration date, without deleting the item or
-  changing its expiration date. Voided warranties stay in the list
-  with a Void status and are excluded from totals and counts.
-- **Status dashboard:** charts, statistics, Total Value (in your
-  default currency), and CSV export of the filtered view.
+- **Purchase Date** (required) — the date you bought the product.
+- **Lifetime Warranty** (checkbox) — tick this for a warranty that
+  never expires; the duration fields disappear.
+- **Warranty Entry Method** — two ways to define the end date:
+  - **Warranty Duration** — enter **Years**, **Months**, and/or
+    **Days**; the expiration date is calculated from the purchase
+    date.
+  - **Exact Expiration Date** — pick the expiration date directly
+    from the calendar.
+- **Warranty Type** (optional) — Standard, Extended, Manufacturer,
+  Third Party, Store, Premium, Limited, Full, Parts Only, Labor Only,
+  International, Accidental Damage, or **Other (Custom)**, which
+  reveals a text field for your own type name.
+- **Currency** — the currency for this warranty's price. It defaults
+  to your currency setting; a warranty priced in a different currency
+  is excluded from the Total Value card on the status dashboard.
+- **Purchase Price** (optional) — feeds the Total Value statistic.
+- **Notes** (optional) — free text; notes are searchable.
+
+### Tab 3 — Documents (file icon)
+
+- **Product Photo** (optional) — PNG, JPG, or WebP. The photo becomes
+  the card thumbnail; clicking it opens the full-size image.
+- **Invoice** — three ways to attach it: **Choose File** (upload a
+  PDF or image, stored locally), **Store in Paperless-ngx** (when the
+  integration is enabled — pick the storage radio, then
+  **Browse Paperless-ngx Documents** to link an existing document),
+  or **Or Link to Invoice URL** (paste an external link).
+- **Product Manual** (optional) — same three options as the invoice.
+- **Files (ZIP/RAR, Optional)** — an archive of extra files, uploaded
+  or linked by URL. These are "other" documents: owner/admin-only
+  even in global view.
+
+### Tab 4 — Tags (tag icon)
+
+- **Search or add new tag** — type to filter existing tags, or type a
+  new name to create one on the spot. Click a tag to attach it;
+  attached tags show above the field.
+- **Manage Tags** — opens the tag manager (see Organizing below).
+
+### Tab 5 — Summary (checkmark icon)
+
+Reviews everything before you commit: Product Information, Warranty
+Details, Documents, and Tags. Click **Add Warranty** to save. The new
+card appears in your list immediately.
+
+Watch the whole flow:
+
+![Adding a warranty, start to finish](images/add-warranty.gif)
+
+## ✏️ Editing a warranty
+
+Click the **pencil (Edit)** icon on a card. The edit form has the same
+five tabs as the add form, pre-filled, plus per-document
+**Delete Photo** / **Delete Invoice** / **Delete Manual** /
+**Delete Files** buttons in the Documents tab. Click **Save Changes**
+to apply, or **Cancel** to discard.
+
+![Edit warranty form](images/edit-warranty.png)
+
+## 🪧 Warranty cards — what you see, and what each button does
+
+Each card shows: the product name, **Age** (time since purchase),
+**Warranty** (duration), **Warranty Ends** (expiration date),
+**Price**, **Vendor**, and a bottom bar with either **days remaining**
+or the status. Clicking the photo thumbnail opens the full-size image.
+
+Status colors (highest precedence first: Archived, then Void, then the
+date-based status):
+
+- 🟢 **Active** — green header, days remaining shown.
+- 🟠 **Expiring Soon** — orange header, inside your "Expiring Soon
+  Days" window (default 30 days, set in Settings).
+- 🔴 **Expired** — red header. A warranty that expires *today* still
+  counts as active, not expired, everywhere (list, dashboard,
+  notifications).
+- 🟣 **Void** — purple header and a **Void** bar; the warranty stays
+  in the list but is excluded from totals, counts, the timeline, and
+  expiry notifications.
+- ⬛ **Archived** — kept for reference, excluded from the active
+  views; find archived items with the Archived filter.
+
+The five icons in the card header, left to right:
+
+| Icon | Button | What it does |
+| --- | --- | --- |
+| 📄 | **Claims** | Opens the warranty's claims (see Claims below). |
+| ✏️ | **Edit** | Opens the edit form. |
+| 📦 | **Archive** | Asks for confirmation, then archives the warranty. Archived items are not deleted; use the Archived filter to find them again. |
+| 🚫 | **Void / Unvoid** | Marks the warranty void (or restores a voided one). Voiding never changes the expiration date. |
+| 🗑️ | **Delete** | Asks for confirmation ("Are you sure? This action cannot be undone") and permanently deletes the warranty and its documents. |
+
+## 🔍 Searching, filtering, and sorting
+
+Above the list, left to right:
+
+- **Search box** — filters as you type (with a **× Clear search**
+  button once text is entered). It matches product name, model,
+  vendor, notes, tags, and serial numbers.
+- **Filter** (funnel icon) — opens a popover with four dropdowns:
+  **Status** (All Status, Active, Expiring Soon, Expired, Void,
+  Archived), **Tag**, **Vendor**, and **Warranty Type**. Click
+  **Apply** to filter, **Clear** to reset. A dot on the Filter button
+  shows when a filter is active.
+
+  ![Filter popover](images/filter-popover.png)
+
+- **Sort** (sort icon) — orders the list by **Expiration Date**
+  (default), **Purchase Date**, **Age**, **Product Name**, **Vendor**,
+  or **Warranty Type**.
+
+  ![Sort popover](images/sort-popover.png)
+
+- **Refresh** (circular arrow, next to Add New Warranty) — reloads
+  the list from the server.
+- **Previous / Next** — pages through the list when there are more
+  warranties than fit on one page.
+
+Watch filtering in action — here, narrowing the list to voided
+warranties only:
+
+![Filtering to void warranties](images/filter-void.gif)
+
+## 🗂️ Organizing
+
+### Tags
+
+Click **Tags** in the toolbar to open the tag manager:
+
+- **New tag name** + **color picker** + **Add Tag** — creates a tag.
+  Tags have colors, so a card's tags are recognizable at a glance.
+- **Existing Tags** — the tags already defined, with edit/delete
+  options.
+
+Tags are also managed from inside the add/edit forms
+(**Manage Tags** button on the Tags tab), and attached to a warranty
+from that same tab.
+
+![Manage Tags](images/tags-manage.png)
+
+### Views
+
+**View** (eye icon) switches how the list is rendered — your choice is
+remembered, and it is also the **Default View** setting in Settings:
+
+- **Grid** — cards (default).
+- **List** — compact rows.
+- **Table** — columns for Product, Purchase Date, Expiration, Status,
+  and Actions.
+
+![Table view](images/table-view.png)
+
+### Scope: Personal vs Global
+
+**Scope** (people icon) appears when the admin has enabled the global
+view. **Personal** shows only your warranties; **Global** shows every
+user's warranties. Other users' warranties are read-only for you, and
+their claim/"other" documents are never shown to you.
+
+### Archiving
+
+Archive from the card's box icon. Archiving is reversible in spirit —
+nothing is deleted — but there is no "unarchive" button: archived
+warranties live under the **Archived** filter, and you can edit or
+delete them from there.
+
+### Void status
+
+Void from the card's circle icon when a warranty's conditions are
+broken before its expiration date — e.g. an unauthorized repair. The
+warranty keeps its expiration date, stays visible with a purple Void
+status, and drops out of every total, count, chart, and notification.
+Click the icon again (**Unvoid**) to restore it.
 
 Example: a voided warranty (purple, Void) next to an active one:
 
 ![Void warranty example](images/void-status.png)
 
-## Claims
+## 📋 Claims
 
-Warranty claims are managed end-to-end with statuses, dates,
-resolutions, and full lifecycle visibility. Claims can carry
-documents: attach a file directly, or upload it to Paperless-ngx and
-link it.
-
-Example claim with attached documents, including one linked from Paperless-ngx:
+Click the **document (Claims)** icon on a card. The claims window
+shows the warranty (name, vendor, expiration, days remaining) and its
+claims, each with its status badge, dates, description, resolution,
+and documents.
 
 ![Claim with documents](images/claim-documents.png)
 
-## CSV import and export
+### Adding or editing a claim
 
-Use **Data** > **Import** to import warranty data from CSV, and the
-export actions to download your data. Exports include every field
-(notes, currency, model, warranty type), so a re-import restores your
-data exactly. Required import fields are the product name and purchase
-date (ISO format `YYYY-MM-DD`), plus a duration (years, months, or
-days) unless the warranty is lifetime. The full field reference is in
-the [Usage section of the
-README](https://github.com/sassanix/Warracker#usage).
+**Add New Claim** (or **Edit** on an existing claim) opens the claim
+form:
+
+- **Claim Date** (required) — when you filed the claim.
+- **Status** — Submitted, In Progress, Approved, Denied, Resolved, or
+  Cancelled.
+- **Claim Number** (optional) — the reference your vendor gave you,
+  e.g. "CLM-2025-001".
+- **Description** — the issue and reason for the claim.
+- **Resolution** — what the vendor did (fill in later as the claim
+  progresses).
+- **Resolution Date** — when it was resolved.
+
+**Save** stores the claim; **Cancel** discards it. **Delete** on a
+claim removes it permanently.
+
+![Add Claim form](images/claim-form.png)
+
+### Claim documents
+
+Each claim has a **Documents** section:
+
+- **Upload file** dropdown + **Attach document** button — attach a
+  file directly to the claim. (When Paperless-ngx is enabled, the
+  dropdown also offers uploading to Paperless-ngx.)
+- **×** next to a document — removes that document from the claim.
+- Documents linked from Paperless-ngx show a Paperless badge; like
+  other claim documents, they are visible only to the warranty's
+  owner and admins, even in global view.
+
+## 📊 Status dashboard
+
+Open it from the header's **Status** link. It shows:
+
+- **Stat cards** — Active, Expiring Soon, Expired, Total, Archived,
+  and Void counts, plus **Total Value**. Clicking the **ⓘ** on Total
+  Value explains the rule: the sum of purchase prices of warranties
+  that aren't archived or voided, counted in your default currency.
+  Warranties with no currency set use your default currency;
+  warranties priced in a different currency, and warranties without a
+  price, are excluded (counted as 0).
+- **Warranty Distribution** — donut chart of Active / Expiring Soon /
+  Expired.
+- **Expiration Timeline** — bar chart of expirations over time.
+- **Recently Expired or Expiring Soon** — a table with its own
+  search box, status filter, sortable columns (Product, Purchase
+  Date, Expiration Date, Status), and **Export** button for a CSV of
+  the filtered view.
+- **Personal / Global toggle** (top right, when global view is
+  enabled) and a **Refresh** button to reload the dashboard.
+
+![Status dashboard](images/status-dashboard.png)
+
+## 📥 CSV import and export
+
+**Data** (database icon) in the toolbar has two options:
+
+- **Import** — opens a file picker for a CSV file. Required columns
+  are the product name and purchase date (ISO format `YYYY-MM-DD`),
+  plus a duration (years, months, or days) unless the warranty is
+  lifetime. Exports include every field (notes, currency, model,
+  warranty type), so re-importing an export restores your data
+  exactly. The full field reference is in the [Usage section of the
+  README](https://github.com/sassanix/Warracker#usage).
+- **Export** — downloads your warranties as a CSV file.
+
+## 🌐 Languages
+
+The interface is available in 20 languages, switched from
+**Settings → Preferences → Language**. Warranty data itself (product
+names, notes) is never translated — only the interface text.

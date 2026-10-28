@@ -71,8 +71,30 @@ PostgreSQL container first, create a database and user, then point the
 
 ## After installing
 
-- Create the first account: it becomes the admin, who manages other
-  users and roles. See [Authentication](Authentication).
-- Add your first warranty: see [User Guide](User-Guide).
-- For the full feature list and screenshots, see the
-  [README](https://github.com/sassanix/Warracker#readme).
+First-run checklist:
+
+1. **Create the first account** — it automatically becomes the owner
+   and admin, who manages other users and roles. See
+   [Authentication](Authentication).
+
+   ![Login page](images/login.png)
+
+2. **Add your first warranty** — click **Add New Warranty** and walk
+   through the Product, Warranty, Documents, Tags, and Summary tabs.
+   See [User Guide](User-Guide) (it includes a GIF of the whole
+   flow).
+3. **Set your notification preferences** — in
+   **Settings → Notification Settings**, pick Email, Apprise, or
+   Both, plus when digests go out. See
+   [Notifications](Notifications).
+4. **Optional, for admins** — connect Paperless-ngx
+   ([Paperless-ngx](Paperless-ngx)) or an OIDC provider
+   ([Authentication](Authentication)), and decide whether the global
+   view fits your household or team
+   ([Settings](Settings) → Site Settings).
+5. **Invite others** — with Registration Enabled (Site Settings),
+   anyone can register; the owner and admins manage roles from the
+   users list.
+
+For the full feature list and screenshots, see the
+[README](https://github.com/sassanix/Warracker#readme).
