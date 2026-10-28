@@ -46,8 +46,8 @@ Warracker is an open-source, self-hosted warranty tracker. It lets individuals a
   restore.
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/sync-alt.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/sync-alt.svg" width="16" alt="sync-alt icon"></picture> **[Updating](Updating)** — how to update, which image tag
   to use, and how to roll back safely.
-- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/server.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/server.svg" width="16" alt="server icon"></picture> **[Reverse Proxy](Reverse-Proxy)** — Nginx, Caddy, and
-  Traefik examples for serving Warracker on your own domain with
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/server.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/server.svg" width="16" alt="server icon"></picture> **[Reverse Proxy](Reverse-Proxy)** — Nginx, Caddy, Traefik, and Cloudflare Tunnel
+  examples for serving Warracker on your own domain with
   HTTPS.
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/shield-alt.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/shield-alt.svg" width="16" alt="shield-alt icon"></picture> **[Security](Security)** — HTTPS, secrets, closing
   registration, Global View trade-offs, and how to report a
