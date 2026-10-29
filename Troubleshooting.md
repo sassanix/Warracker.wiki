@@ -69,6 +69,39 @@ The switch only appears when an admin has enabled Global View in Settings. If it
 
 That is the global view, and it is intentional for family/team instances: when Global View is on, every user can see every warranty, including downloading invoices, manuals, and photos. Claim documents and "other documents" are never shared through the global view — they stay owner/admin-only. If you did not intend this, turn Global View off in Settings, or switch it to "Admin Only". See [Authentication](Authentication).
 
+## Error numbers
+
+When something fails, the app answers with an HTTP status number, and
+the interface or the log shows it. This is what each number means in
+Warracker, and what to do about it.
+
+| Number | Meaning | What to do |
+|---|---|---|
+| **400** | Bad request — something in what was sent is invalid: a required field is missing, the product name or serial number is over 255 characters, a tag name is over 50 characters, the expiration date is before the purchase date, an uploaded file type is not allowed, or a CSV field is over 128 KB. | Fix the field the error message names and try again — the message itself says which rule was hit. |
+| **401** | Unauthorized — you are not logged in, or your session has expired. | Log in again. If it starts right after the container was recreated, the `SECRET_KEY` was not preserved and old sessions no longer verify — see [Configuration](Configuration). |
+| **403** | Forbidden — you are logged in, but not allowed: the warranty or document belongs to another user, the action is admin-only, or you tried to link a Paperless-ngx document that belongs to another user. | Use the owning account, or ask an admin. Claim documents and "other documents" stay owner/admin-only even with Global View on. |
+| **404** | Not found — the warranty, claim, or document does not exist, or exists but is not visible to your account. The app answers 404 in both cases on purpose, so it never reveals whether another user's data exists. | Check you are logged in as the right user, and that the link or ID is correct. |
+| **409** | Conflict — something with that name already exists: a username or email address at registration, or a tag name on your account. | Pick a different name or email address. |
+| **413** | File too large — an upload is bigger than the server's limit (`MAX_UPLOAD_MB`, 16 MB in the shipped compose file). | Shrink the file (phone photos are the usual cause), or raise `MAX_UPLOAD_MB` in `.env` and recreate the container. |
+| **500** | Server error — something failed inside the app. | Check `docker compose logs warracker` for the error at the time it happened, and include those lines if you open an issue. |
+| **502** | Bad gateway — this one comes from nginx or your reverse proxy, not the app: the app container is down, still starting, or unreachable. | Run `docker compose ps` to check the container is up, give it a few seconds after a restart, and check the proxy points at the right port (8005 on the host, 80 inside the container). See [Reverse Proxy](Reverse-Proxy). |
+| **503** | Service unavailable — a feature you called is not available: the Paperless-ngx integration is disabled or unreachable, Apprise notifications are not available, or the health check cannot reach the database. | Check the feature is enabled in Settings and its service is running. For Paperless, see the Paperless section above. |
+
+### Named error codes
+
+Some 400 and 403 answers also carry a `code` field, visible in API
+responses and in the logs:
+
+| Code | Meaning |
+|---|---|
+| `file_type_not_allowed` | The uploaded file's extension is not allowed for that upload (product photos: `.png`, `.jpg`, `.jpeg`, `.webp`). |
+| `product_name_too_long` | The product name is over 255 characters. |
+| `serial_number_too_long` | The serial number is over 255 characters. |
+| `csv_field_too_large` | A field in the CSV import is over 128 KB. |
+| `expiration_before_purchase` | The expiration date is before the purchase date. |
+| `invalid_claim_status` | The claim status is not one of the valid claim statuses. |
+| `paperless_document_not_owned` | (403) The Paperless-ngx document belongs to another user; only its owner, or an admin, can link it. |
+
 ## Still stuck?
 
 Open an issue on [GitHub](https://github.com/sassanix/Warracker/issues) with your version, install method, steps to reproduce, and the relevant log lines — see [FAQ](FAQ).
