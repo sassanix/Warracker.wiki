@@ -89,7 +89,6 @@ Unraid users can install Warracker from Community Apps
 - [Changelog](https://github.com/sassanix/Warracker/blob/main/CHANGELOG.md)
 - [Issue tracker](https://github.com/sassanix/Warracker/issues)
 - [Security advisories](https://github.com/sassanix/Warracker/security/advisories)
-- [Community Apps listing](https://ca.unraid.net/apps/warracker-0pkvcdo0mizgxc)
 
 ## Screenshots
 

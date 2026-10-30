@@ -72,7 +72,9 @@ volumes:
 
 ## Install on Unraid
 
-Install Warracker from Community Apps (Tools > System). The listing
+Install Warracker from the
+[Community Apps listing](https://ca.unraid.net/apps/warracker-0pkvcdo0mizgxc)
+(Tools > System). The listing
 points at `ghcr.io/sassanix/warracker/main:latest`. As with any
 install, Warracker requires a PostgreSQL database: install a
 PostgreSQL container first, create a database and user, then point the
