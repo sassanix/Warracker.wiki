@@ -4,14 +4,21 @@
 
 - [What is Warracker?](#what-is-warracker)
 - [What do I need to run it?](#what-do-i-need-to-run-it)
+- [Can I use SQLite or another database instead of PostgreSQL?](#can-i-use-sqlite-or-another-database-instead-of-postgresql)
 - [Can I run Warracker without Docker?](#can-i-run-warracker-without-docker)
 - [Where is my data?](#where-is-my-data)
 - [Is there a mobile app?](#is-there-a-mobile-app)
 - [How many users can I have?](#how-many-users-can-i-have)
+- [How do I disable registration after my users are created?](#how-do-i-disable-registration-after-my-users-are-created)
+- [Can I share my warranties with other users, like my family?](#can-i-share-my-warranties-with-other-users-like-my-family)
 - [I forgot my password. How do I get back in?](#i-forgot-my-password-how-do-i-get-back-in)
+- [OIDC sign-in redirects to localhost, or fails — what should I check?](#oidc-sign-in-redirects-to-localhost-or-fails--what-should-i-check)
 - [Can I serve Warracker under a subpath, like example.com/warracker?](#can-i-serve-warracker-under-a-subpath-like-examplecomwarracker)
 - [Can each user connect their own Paperless-ngx account?](#can-each-user-connect-their-own-paperless-ngx-account)
+- [Does deleting a warranty or claim delete my documents from Paperless-ngx?](#does-deleting-a-warranty-or-claim-delete-my-documents-from-paperless-ngx)
 - [Can I export everything, files included, as one archive?](#can-i-export-everything-files-included-as-one-archive)
+- [My CSV import fails or imports nothing — what does the file need?](#my-csv-import-fails-or-imports-nothing--what-does-the-file-need)
+- [Can I set the expiration date directly instead of a duration?](#can-i-set-the-expiration-date-directly-instead-of-a-duration)
 - [What happens on the day a warranty expires?](#what-happens-on-the-day-a-warranty-expires)
 - [Do expiry notifications repeat?](#do-expiry-notifications-repeat)
 - [Does Warracker handle multiple currencies?](#does-warracker-handle-multiple-currencies)
@@ -25,6 +32,10 @@ Warracker is an open-source, self-hosted warranty tracker. It organizes product 
 ## What do I need to run it?
 
 Docker and Docker Compose. The compose file includes PostgreSQL, so you do not need a separate database server. See [Getting Started](Getting-Started).
+
+## Can I use SQLite or another database instead of PostgreSQL?
+
+No. Warracker requires PostgreSQL — the compose file runs one for you, and there is no embedded-database mode. If you already run PostgreSQL elsewhere, point the `DB_*` variables at it instead (see [Configuration](Configuration)).
 
 ## Can I run Warracker without Docker?
 
@@ -42,9 +53,21 @@ No native app. The web interface is responsive and works on phones and tablets, 
 
 There is no hard limit. The first account created on a fresh install automatically becomes the owner/admin. See [Authentication](Authentication) for roles and the global view.
 
+## How do I disable registration after my users are created?
+
+An admin can turn registration off in the admin site settings (the registration toggle in Settings). Existing accounts are unaffected; new sign-ups are refused. See [Security](Security) for the recommended setup.
+
+## Can I share my warranties with other users, like my family?
+
+Yes — that is what the global view is for. When it is on (it is by default), every signed-in user on the instance can browse all warranties, including invoices, manuals, and product photos. "Other documents" and claim documents stay visible to the owner and admins only. Admins can turn the global view off, or limit it to admins, in the site settings. See [Authentication](Authentication).
+
 ## I forgot my password. How do I get back in?
 
 Use the "Forgot password" link on the login page. That sends a reset link by email, so it only works if SMTP is configured (see [Configuration](Configuration)). An admin cannot reset another user's password from the admin panel, so keep a second admin account as a backup — see [Security](Security).
+
+## OIDC sign-in redirects to localhost, or fails — what should I check?
+
+Almost always the public URL. Warracker builds the OIDC redirect address from the URL it believes it lives at, so the frontend URL in [Configuration](Configuration) must be your real public address — including the port, if it is non-standard — not localhost. If the identity provider itself cannot be reached, check the server's network path to it as well. [Authentication](Authentication) and [Troubleshooting](Troubleshooting) walk through the common cases.
 
 ## Can I serve Warracker under a subpath, like example.com/warracker?
 
@@ -54,9 +77,21 @@ Not currently. Warracker must be served at the root of a domain (for example, wa
 
 Not yet. Paperless-ngx is configured once for the whole instance, and document access is then tracked per Warracker user (see [Paperless-ngx](Paperless-ngx)). Per-user Paperless tokens are an open feature request.
 
+## Does deleting a warranty or claim delete my documents from Paperless-ngx?
+
+No. Warracker never deletes anything from Paperless-ngx. Deleting a warranty or a claim removes Warracker's link to the document and deletes files stored locally in Warracker, but the document itself stays in Paperless-ngx untouched.
+
 ## Can I export everything, files included, as one archive?
 
 Not yet. CSV export covers all warranty data but not the uploaded files. A full backup is a database dump plus a copy of the uploads folder — see [Backup and Restore](Backup-and-Restore). A single-archive export is an open feature request.
+
+## My CSV import fails or imports nothing — what does the file need?
+
+The required columns are `ProductName` and `PurchaseDate` in ISO format (`YYYY-MM-DD`), plus a duration (years, months, or days) — unless the row is a lifetime warranty or gives an `ExpirationDate` instead. A file exported from Warracker always re-imports cleanly. The full field reference is in the [User Guide](User-Guide#csv-import-and-export).
+
+## Can I set the expiration date directly instead of a duration?
+
+Yes. The add and edit forms accept either a duration — years, months, and days in any combination — or an exact expiration date; use whichever the paperwork states. Lifetime warranties have no expiration date at all. CSV import accepts an `ExpirationDate` column the same way.
 
 ## What happens on the day a warranty expires?
 
