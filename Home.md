@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/logo.png" width="110" alt="Warracker logo">
+</p>
+
 # Warracker Wiki
 
 Welcome to the Warracker wiki.
