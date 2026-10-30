@@ -1,5 +1,34 @@
 # User Guide
 
+## Contents
+
+- [Header and navigation](#-header-and-navigation)
+- [Accounts and roles](#-accounts-and-roles)
+- [Adding a warranty](#-adding-a-warranty)
+  - [Tab 1 — Product (box icon)](#tab-1--product-box-icon)
+  - [Tab 2 — Warranty (shield icon)](#tab-2--warranty-shield-icon)
+  - [Tab 3 — Documents (file icon)](#tab-3--documents-file-icon)
+  - [Tab 4 — Tags (tag icon)](#tab-4--tags-tag-icon)
+  - [Tab 5 — Summary (checkmark icon)](#tab-5--summary-checkmark-icon)
+- [Editing a warranty](#-editing-a-warranty)
+- [Warranty cards — what you see, and what each button does](#-warranty-cards--what-you-see-and-what-each-button-does)
+- [Searching, filtering, and sorting](#-searching-filtering-and-sorting)
+- [Organizing](#-organizing)
+  - [Tags](#tags)
+  - [Views](#views)
+  - [Scope: Personal vs Global](#scope-personal-vs-global)
+  - [Archiving](#archiving)
+  - [Void status](#void-status)
+- [Claims](#-claims)
+  - [Adding or editing a claim](#adding-or-editing-a-claim)
+  - [Claim documents](#claim-documents)
+- [Status dashboard](#-status-dashboard)
+- [CSV import and export](#-csv-import-and-export)
+  - [Import field reference](#import-field-reference)
+- [Languages](#-languages)
+  - [Supported languages](#supported-languages)
+  - [Language selection features](#language-selection-features)
+
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/compass.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/compass.svg" width="20" alt="compass icon"></picture> Header and navigation
 
 Every page shares the same header:
@@ -235,7 +264,7 @@ shows the warranty (name, vendor, expiration, days remaining) and its
 claims, each with its status badge, dates, description, resolution,
 and documents.
 
-![Claim with documents](images/claim-documents.png)
+![Claim with documents](images/claim-documents-2026.png)
 
 ### Adding or editing a claim
 

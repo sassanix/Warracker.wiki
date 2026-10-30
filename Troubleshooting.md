@@ -8,6 +8,22 @@ docker compose logs warrackerdb
 docker compose ps
 ```
 
+## Contents
+
+- [The app container won't start](#the-app-container-wont-start)
+- [I can't log in / OIDC login loops](#i-cant-log-in--oidc-login-loops)
+- [I forgot my password and email isn't set up](#i-forgot-my-password-and-email-isnt-set-up)
+- [Notifications aren't arriving](#notifications-arent-arriving)
+- [Paperless-ngx browse is empty or the connection fails](#paperless-ngx-browse-is-empty-or-the-connection-fails)
+- [Uploads fail](#uploads-fail)
+- [The page looks old after an update](#the-page-looks-old-after-an-update)
+- [The Scope (Personal/Global) switch is missing](#the-scope-personalglobal-switch-is-missing)
+- [CSV import fails](#csv-import-fails)
+- [I can see another user's warranties](#i-can-see-another-users-warranties)
+- [Error numbers](#error-numbers)
+  - [Named error codes](#named-error-codes)
+- [Still stuck?](#still-stuck)
+
 ## The app container won't start
 
 - Check that the database container is healthy first: `docker compose ps` should show `warrackerdb` as healthy. The app waits for the database (up to 30 attempts) and exits if it never becomes ready.

@@ -2,6 +2,18 @@
 
 Warracker holds your purchase history, receipts, and documents, so a few habits matter more here than in a typical self-hosted app. This page collects them in one place.
 
+## Contents
+
+- [Keep Warracker updated](#keep-warracker-updated)
+- [Use HTTPS in production](#use-https-in-production)
+- [Set a real SECRET_KEY](#set-a-real-secret_key)
+- [Close registration when your users are in](#close-registration-when-your-users-are-in)
+- [Use strong, unique passwords](#use-strong-unique-passwords)
+- [Think before enabling Global View](#think-before-enabling-global-view)
+- [Keep a second admin, and back up](#keep-a-second-admin-and-back-up)
+- [What Warracker already does](#what-warracker-already-does)
+- [Reporting a vulnerability](#reporting-a-vulnerability)
+
 ## Keep Warracker updated
 
 Security fixes ship in regular releases — for example, the 1.0.3 release fixed an authorization flaw in file downloads and a stored cross-site scripting issue, and 1.0.4 added access control for Paperless-ngx documents. Update promptly when a release mentions security, and read the release notes first. See [Updating](Updating).

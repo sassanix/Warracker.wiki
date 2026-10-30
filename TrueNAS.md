@@ -4,6 +4,13 @@ Warracker is available in the official TrueNAS Apps catalog, so on
 TrueNAS SCALE you install it from the web UI — no manual Docker setup
 required.
 
+## Contents
+
+- [Install from the catalog](#install-from-the-catalog)
+- [Updating](#updating)
+- [Install as a Custom App instead](#install-as-a-custom-app-instead)
+- [Notes](#notes)
+
 ## Install from the catalog
 
 1. In the TrueNAS web UI, go to **Apps → Discover Apps**.

@@ -6,6 +6,14 @@ listed here — see the
 and the [releases](https://github.com/sassanix/Warracker/releases)
 for what each version added.
 
+## Contents
+
+- [Next — 1.0.4 (in final testing)](#next--104-in-final-testing)
+- [Following — 1.0.5](#following--105)
+- [Planned](#planned)
+- [Under consideration](#under-consideration)
+- [Proposing something](#proposing-something)
+
 ## Next — 1.0.4 (in final testing)
 
 - **Claim documents** — attach documents to a warranty claim:

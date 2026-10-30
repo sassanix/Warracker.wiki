@@ -5,6 +5,13 @@ deadline never sneaks up on you. There are two delivery channels,
 configured per user in **Settings → Notification Settings**, plus
 site-wide Apprise settings for admins.
 
+## Contents
+
+- [Email notifications](#-email-notifications)
+- [Apprise notifications (100+ services)](#-apprise-notifications-100-services)
+- [Notify once per threshold](#-notify-once-per-threshold)
+- [Testing that alerts work](#-testing-that-alerts-work)
+
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/envelope.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/envelope.svg" width="20" alt="envelope icon"></picture> Email notifications
 
 Set **Notification Channel** to **Email** (or **Both**) in your

@@ -9,6 +9,14 @@ Back up a third thing too: your **`.env` file**. It holds the database passwords
 
 CSV export is a useful extra safety net for warranty data, but it does **not** include uploaded files, so it is not a substitute for a real backup.
 
+## Contents
+
+- [Backing up the database](#backing-up-the-database)
+- [Backing up the uploads](#backing-up-the-uploads)
+- [Automating backups](#automating-backups)
+- [Restoring](#restoring)
+- [Two things that trip people up](#two-things-that-trip-people-up)
+
 ## Backing up the database
 
 From the directory containing your compose file (replace `warranty_db`, `warranty_user`, and the container name with your own values from `.env` if they differ):

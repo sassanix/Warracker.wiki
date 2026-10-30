@@ -5,6 +5,15 @@ instead of (or alongside) local file storage. Invoices, manuals,
 product photos, and claim documents can all live in Paperless-ngx and
 stay linked to the right warranty.
 
+## Contents
+
+- [What it does](#what-it-does)
+- [Setup](#-setup)
+- [Attaching Paperless documents to a warranty](#-attaching-paperless-documents-to-a-warranty)
+- [The Paperless document browser](#-the-paperless-document-browser)
+- [Claim documents in Paperless-ngx](#-claim-documents-in-paperless-ngx)
+- [Access rules](#-access-rules)
+
 ## What it does
 
 - Upload a document to Paperless-ngx from Warracker and link it to a
@@ -18,7 +27,7 @@ stay linked to the right warranty.
 
 Example: a claim's Documents section showing local files and one document linked from Paperless-ngx:
 
-![Claim documents including a Paperless link](images/claim-documents.png)
+![Claim documents including a Paperless link](images/claim-documents-2026.png)
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/cog.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/cog.svg" width="20" alt="cog icon"></picture> Setup
 

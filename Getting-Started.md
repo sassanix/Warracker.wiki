@@ -1,5 +1,13 @@
 # Getting Started
 
+## Contents
+
+- [Prerequisites](#prerequisites)
+- [Install with Docker Compose](#install-with-docker-compose)
+- [Install on Unraid](#install-on-unraid)
+- [Install on Proxmox or TrueNAS](#install-on-proxmox-or-truenas)
+- [After installing](#after-installing)
+
 ## Prerequisites
 
 - Docker and Docker Compose installed on your system (not needed

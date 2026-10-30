@@ -7,6 +7,19 @@ Warracker has two layers of configuration:
 
 Copy `Docker/.env.example` (also available as `env.example` at the repository root) to `.env` next to your compose file and fill in the values.
 
+## Contents
+
+- [How it works](#how-it-works)
+- [Database](#database)
+- [Security](#security)
+- [Email / SMTP](#email--smtp)
+- [URLs](#urls)
+- [File uploads](#file-uploads)
+- [Performance](#performance)
+- [OIDC / SSO](#oidc--sso)
+- [Apprise notifications](#apprise-notifications)
+- [Advanced](#advanced)
+
 ## How it works
 
 Inside the container, three services run under a supervisor:

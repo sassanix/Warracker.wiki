@@ -2,6 +2,14 @@
 
 Warracker is open source (AGPL-3.0) and contributions are welcome — code, translations, documentation, and bug reports all count.
 
+## Contents
+
+- [How to contribute](#how-to-contribute)
+- [Setting up a development environment](#setting-up-a-development-environment)
+- [Translating](#translating)
+- [Reporting bugs](#reporting-bugs)
+- [Reporting security issues](#reporting-security-issues)
+
 ## How to contribute
 
 1. **Start with an issue.** Before writing a pull request, make sure the change has been discussed in an issue — open one if it does not exist yet. This avoids duplicate or unwanted work.

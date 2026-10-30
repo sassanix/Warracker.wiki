@@ -7,6 +7,23 @@ section header to expand or collapse it.
 
 ![Settings page, Account Settings section](images/settings.png)
 
+## Contents
+
+- [Account Settings](#-account-settings)
+- [Preferences](#-preferences)
+- [Notification Settings](#-notification-settings)
+- [Security](#-security)
+- [Danger Zone](#-danger-zone)
+- [Admin Settings (admins only)](#-admin-settings-admins-only)
+  - [Admin Actions](#admin-actions)
+  - [Site Settings](#site-settings)
+  - [OIDC SSO Configuration](#oidc-sso-configuration)
+  - [Paperless-ngx Integration](#paperless-ngx-integration)
+  - [Apprise Notifications (site level)](#apprise-notifications-site-level)
+  - [Audit Trail](#audit-trail)
+  - [Transfer Ownership](#transfer-ownership)
+  - [User Management](#user-management)
+
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/user.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/user.svg" width="20" alt="user icon"></picture> Account Settings
 
 Your profile:

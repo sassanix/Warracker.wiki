@@ -1,5 +1,13 @@
 # Authentication
 
+## Contents
+
+- [The login page](#-the-login-page)
+- [Local accounts](#-local-accounts)
+- [OIDC single sign-on](#-oidc-single-sign-on)
+- [Roles at a glance](#-roles-at-a-glance)
+- [Global view](#-global-view)
+
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/key.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/key.svg" width="20" alt="key icon"></picture> The login page
 
 ![Login page](images/login.png)

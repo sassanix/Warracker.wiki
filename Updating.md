@@ -1,5 +1,14 @@
 # <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/sync-alt.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/sync-alt.svg" width="24" alt="sync-alt icon"></picture> Updating
 
+## Contents
+
+- [Before you update](#before-you-update)
+- [Docker Compose](#docker-compose)
+- [Choosing a version](#choosing-a-version)
+- [Unraid](#unraid)
+- [Automatic updates](#automatic-updates)
+- [Rolling back](#rolling-back)
+
 ## Before you update
 
 1. **Back up.** See [Backup and Restore](Backup-and-Restore) — a database dump plus the uploads folder. Updates are tested, but a backup is the only way back.

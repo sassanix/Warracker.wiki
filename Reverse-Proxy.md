@@ -4,6 +4,18 @@ A reverse proxy puts Warracker behind a proper domain with HTTPS — for example
 
 One constraint first: **Warracker must be served at the root of a domain.** Subpaths like `example.com/warracker` are not supported.
 
+## Contents
+
+- [Before you start](#before-you-start)
+- [Nginx](#nginx)
+- [Caddy](#caddy)
+- [Traefik](#traefik)
+- [Cloudflare](#cloudflare)
+  - [Cloudflare Tunnel (no open ports)](#cloudflare-tunnel-no-open-ports)
+  - [Cloudflare in front of your own proxy](#cloudflare-in-front-of-your-own-proxy)
+- [Proxying directly to Gunicorn (advanced)](#proxying-directly-to-gunicorn-advanced)
+- [Troubleshooting proxy problems](#troubleshooting-proxy-problems)
+
 ## Before you start
 
 Set the public URL in your `.env` (see [Configuration](Configuration)):

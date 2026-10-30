@@ -10,6 +10,14 @@ in it — no Docker required.
 > it before running it:
 > https://github.com/community-scripts/ProxmoxVE/blob/main/ct/warracker.sh
 
+## Contents
+
+- [Install](#install)
+- [Default resources](#default-resources)
+- [How it differs from the Docker install](#how-it-differs-from-the-docker-install)
+- [Updating](#updating)
+- [Notes](#notes)
+
 ## Install
 
 Paste this into the **Shell** of your Proxmox node:

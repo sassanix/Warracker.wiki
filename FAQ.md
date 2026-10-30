@@ -1,5 +1,23 @@
 # <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/question-circle.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/question-circle.svg" width="24" alt="question-circle icon"></picture> Frequently Asked Questions
 
+## Contents
+
+- [What is Warracker?](#what-is-warracker)
+- [What do I need to run it?](#what-do-i-need-to-run-it)
+- [Can I run Warracker without Docker?](#can-i-run-warracker-without-docker)
+- [Where is my data?](#where-is-my-data)
+- [Is there a mobile app?](#is-there-a-mobile-app)
+- [How many users can I have?](#how-many-users-can-i-have)
+- [I forgot my password. How do I get back in?](#i-forgot-my-password-how-do-i-get-back-in)
+- [Can I serve Warracker under a subpath, like example.com/warracker?](#can-i-serve-warracker-under-a-subpath-like-examplecomwarracker)
+- [Can each user connect their own Paperless-ngx account?](#can-each-user-connect-their-own-paperless-ngx-account)
+- [Can I export everything, files included, as one archive?](#can-i-export-everything-files-included-as-one-archive)
+- [What happens on the day a warranty expires?](#what-happens-on-the-day-a-warranty-expires)
+- [Do expiry notifications repeat?](#do-expiry-notifications-repeat)
+- [Does Warracker handle multiple currencies?](#does-warracker-handle-multiple-currencies)
+- [How do I update Warracker?](#how-do-i-update-warracker)
+- [How do I report a bug or request a feature?](#how-do-i-report-a-bug-or-request-a-feature)
+
 ## What is Warracker?
 
 Warracker is an open-source, self-hosted warranty tracker. It organizes product warranties, monitors expiration dates, and stores receipts, invoices, manuals, and other documents in one place. See [Home](Home) for the feature list.
