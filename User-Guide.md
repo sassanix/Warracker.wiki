@@ -296,17 +296,65 @@ Open it from the header's **Status** link. It shows:
 
 **Data** (database icon) in the toolbar has two options:
 
-- **Import** — opens a file picker for a CSV file. Required columns
-  are the product name and purchase date (ISO format `YYYY-MM-DD`),
-  plus a duration (years, months, or days) unless the warranty is
-  lifetime. Exports include every field (notes, currency, model,
-  warranty type), so re-importing an export restores your data
-  exactly. The full field reference is in the [Usage section of the
-  README](https://github.com/sassanix/Warracker#usage).
+- **Import** — opens a file picker for a CSV file. The field
+  reference is below.
 - **Export** — downloads your warranties as a CSV file.
+
+### Import field reference
+
+| Field Name     | Format / Example                          | Required?                                              | Notes                                                                 |
+|----------------|-------------------------------------------|--------------------------------------------------------|-----------------------------------------------------------------------|
+| **ProductName** | Text                                       | ✅ Yes                                                  | Provide the name of the product.                                     |
+| **PurchaseDate** | Date (`YYYY-MM-DD`, e.g., `2024-05-21`)   | ✅ Yes                                                  | Use ISO format only.                                                 |
+| **WarrantyDurationYears** | Whole Number (`0`, `1`, `5`)              | ✅ Yes, if `IsLifetime` is `FALSE` and Months/Days are 0/blank. At least one duration field (Years, Months, Days) must be non-zero if not lifetime. | Represents the years part of the warranty. Can be combined with Months and Days. |
+| **WarrantyDurationMonths** | Whole Number (`0`, `6`, `18`)             | ✅ Yes, if `IsLifetime` is `FALSE` and Years/Days are 0/blank. At least one duration field (Years, Months, Days) must be non-zero if not lifetime. | Represents the months part of the warranty. Can be combined with Years and Days. Max 11 if Years also provided. |
+| **WarrantyDurationDays** | Whole Number (`0`, `15`, `90`)              | ✅ Yes, if `IsLifetime` is `FALSE` and Years/Months are 0/blank. At least one duration field (Years, Months, Days) must be non-zero if not lifetime. | Represents the days part of the warranty. Can be combined with Years and Months. Max 29/30 if Months also provided. |
+| **ExpirationDate** | Date (`YYYY-MM-DD`, e.g., `2031-10-08`)   | ❌ No (Optional)                                        | Use this if duration fields are 0 and `IsLifetime` is `FALSE`.       |
+| **IsLifetime**  | `TRUE` or `FALSE` (case-insensitive)       | ❌ No (Optional)                                        | If omitted, defaults to `FALSE`. If `TRUE`, duration fields are ignored. |
+| **PurchasePrice** | Number (`199.99`, `50`)                    | ❌ No (Optional)                                               | Cannot be negative if provided.                                      |
+| **SerialNumber** | Text (`SN123`, `SN123,SN456`)              | ❌ No (Optional)                                        | For multiple values, separate with commas. Exports use JSON encoding when a value itself contains a comma; the importer accepts both formats. |
+| **ProductURL**   | Text (URL format)                         | ❌ No (Optional)                                        | Full URL to product page (optional field). https://producturl.com                           |
+| **Vendor**       | Text                                      | ❌ No (Optional)                                        | Name of the vendor or seller where the product was purchased.        |
+| **Tags**         | Text (`tag1,tag2`)                        | ❌ No (Optional)                                        | Use comma-separated values for multiple tags. Exports use JSON encoding when a tag itself contains a comma; the importer accepts both formats. |
+| **Notes**        | Text                                      | ❌ No (Optional)                                        | Free-text notes stored with the warranty. Included in CSV exports, so re-importing an export restores them. |
+| **Currency**     | Currency code (`USD`, `EUR`, `CAD`)       | ❌ No (Optional)                                        | Must be a supported currency code; unknown codes fall back to your preferred currency. Included in CSV exports. |
+| **ModelNumber**  | Text                                      | ❌ No (Optional)                                        | Product model number. Included in CSV exports.                       |
+| **WarrantyType** | Text                                      | ❌ No (Optional)                                        | Warranty type (e.g. manufacturer, extended). Included in CSV exports. |
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/globe.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/globe.svg" width="20" alt="globe icon"></picture> Languages
 
 The interface is available in 20 languages, switched from
 **Settings → Preferences → Language**. Warranty data itself (product
 names, notes) is never translated — only the interface text.
+
+### Supported languages
+
+| Language | Code | Native Name | Notes |
+|---|---:|---|---|
+| <img src="https://flagcdn.com/16x12/sa.png" width="16" height="12" alt="SA"> Arabic | ar | العربية | *RTL Support* |
+| <img src="https://flagcdn.com/16x12/cz.png" width="16" height="12" alt="CZ"> Czech | cs | Čeština | |
+| <img src="https://flagcdn.com/16x12/de.png" width="16" height="12" alt="DE"> German | de | Deutsch | |
+| <img src="https://flagcdn.com/16x12/gb.png" width="16" height="12" alt="GB"> English | en | English | *Default* |
+| <img src="https://flagcdn.com/16x12/es.png" width="16" height="12" alt="ES"> Spanish | es | Español | |
+| <img src="https://abs.twimg.com/responsive-web/client-web/1f1ee-1f1f7.4a41f56a.svg" width="16" height="12" alt="IR"> Persian | fa | فارسی | *RTL Support* |
+| <img src="https://flagcdn.com/16x12/fr.png" width="16" height="12" alt="FR"> French | fr | Français | |
+| <img src="https://flagcdn.com/16x12/in.png" width="16" height="12" alt="IN"> Hindi | hi | हिन्दी | |
+| <img src="https://flagcdn.com/16x12/it.png" width="16" height="12" alt="IT"> Italian | it | Italiano | |
+| <img src="https://flagcdn.com/16x12/jp.png" width="16" height="12" alt="JP"> Japanese | ja | 日本語 | |
+| <img src="https://flagcdn.com/16x12/kr.png" width="16" height="12" alt="KR"> Korean | ko | 한국어 | |
+| <img src="https://flagcdn.com/16x12/nl.png" width="16" height="12" alt="NL"> Dutch | nl | Nederlands | |
+| <img src="https://flagcdn.com/16x12/pt.png" width="16" height="12" alt="PT"> Portuguese | pt | Português | |
+| <img src="https://flagcdn.com/16x12/ru.png" width="16" height="12" alt="RU"> Russian | ru | Русский | |
+| <img src="https://flagcdn.com/16x12/ua.png" width="16" height="12" alt="UA"> Ukrainian | uk | Українська | |
+| <img src="https://flagcdn.com/16x12/cn.png" width="16" height="12" alt="CN"> Chinese (Simplified) | zh_CN | 简体中文 | |
+| <img src="https://flagcdn.com/16x12/hk.png" width="16" height="12" alt="HK"> Chinese (Hong Kong) | zh_HK | 繁體中文 (香港) | |
+| <img src="https://flagcdn.com/16x12/tr.png" width="16" height="12" alt="TR"> Turkish | tr | Türkçe | |
+| <img src="https://flagcdn.com/16x12/pl.png" width="16" height="12" alt="PL"> Polish | pl | Polski | |
+| <img src="https://flagcdn.com/16x12/il.png" width="16" height="12" alt="IL"> Hebrew | he | עברית | *RTL Support* |
+
+### Language selection features
+
+- **Auto-Detection:** Automatically detects browser language on first visit
+- **User Preference:** Saves individual language choice to user profile
+- **Native Names:** Dropdown displays language names in native scripts for clarity
+- **Instant Switching:** Change languages in real-time without page reload
