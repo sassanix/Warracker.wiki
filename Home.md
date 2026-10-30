@@ -67,6 +67,8 @@ Warracker is an open-source, self-hosted warranty tracker. It lets individuals a
   in it, no Docker required.
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/hdd.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/hdd.svg" width="16" alt="hdd icon"></picture> **[TrueNAS](TrueNAS)** — install from the official
   TrueNAS Apps catalog, or as a Custom App with the compose file.
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/server.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/server.svg" width="16" alt="server icon"></picture> **[Unraid](Getting-Started#install-on-unraid)** — install from
+  Community Apps (Tools > System), straight from the catalog listing.
 
 ## Getting started
 
