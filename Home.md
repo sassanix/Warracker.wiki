@@ -100,7 +100,7 @@ The warranty list, with search, filters, and days-remaining on each card:
 
 The status dashboard:
 
-![Status dashboard](images/status-dashboard.png)
+![Status dashboard](images/status-dashboard-2026.png)
 
 ## About this wiki
 

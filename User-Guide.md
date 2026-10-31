@@ -319,7 +319,7 @@ Open it from the header's **Status** link. It shows:
 - **Personal / Global toggle** (top right, when global view is
   enabled) and a **Refresh** button to reload the dashboard.
 
-![Status dashboard](images/status-dashboard.png)
+![Status dashboard](images/status-dashboard-2026.png)
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/file-csv.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/file-csv.svg" width="20" alt="file-csv icon"></picture> CSV import and export
 
