@@ -8,33 +8,12 @@ for what each version added.
 
 ## Contents
 
-- [Next — 1.0.4 (in final testing)](#next--104-in-final-testing)
-- [Following — 1.0.5](#following--105)
+- [Next — 1.0.5](#next--105)
 - [Planned](#planned)
 - [Under consideration](#under-consideration)
 - [Proposing something](#proposing-something)
 
-## Next — 1.0.4 (in final testing)
-
-- **Claim documents** — attach documents to a warranty claim:
-  approval or rejection letters, photos of the defect, repair
-  invoices. Owner and admins only, never shared through global view.
-- **Void warranty status** — mark a warranty void when its
-  conditions are broken, without deleting it or changing its
-  expiration date. Voided warranties get their own status and count
-  card and drop out of totals and expiry alerts.
-- **Paperless-ngx access control** — documents in a shared
-  Paperless-ngx instance are scoped per user: search, linking, and
-  downloads follow ownership, closing two reported security issues.
-- **Paperless document titles** — uploads are titled after the
-  product ("<Product> - Invoice") instead of the uploaded filename.
-- **Skip the login screen in OIDC-only mode** — go straight to your
-  identity provider, with a safe fallback if sign-in fails.
-- **Fixes** — the Total Value card again counts warranties with no
-  currency set, and the first OIDC user now correctly becomes the
-  instance owner.
-
-## Following — 1.0.5
+## Next — 1.0.5
 
 - **Mobile photo capture** — take a photo of a product or receipt
   directly from the add and edit forms on a phone; large images are
