@@ -19,6 +19,7 @@ for what each version added.
   directly from the add and edit forms on a phone; large images are
   downscaled in the browser before upload.
   ([PR #249](https://github.com/sassanix/Warracker/pull/249))
+
 ## Planned
 
 - **Calendar integration** — see upcoming warranty expirations
