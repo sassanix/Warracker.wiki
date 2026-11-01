@@ -19,14 +19,6 @@ for what each version added.
   directly from the add and edit forms on a phone; large images are
   downscaled in the browser before upload.
   ([PR #249](https://github.com/sassanix/Warracker/pull/249))
-- **Invoice scan-to-prefill** — upload or scan an invoice and
-  Warracker reads the product name, vendor, purchase date, and price
-  from it, then opens the add form pre-filled for review. The scanned
-  file is stored as the warranty's invoice document. Extraction runs
-  locally on the server with Tesseract OCR — no cloud service sees
-  your documents. Warranty duration stays a manual choice, and a
-  scan never creates a warranty on its own.
-
 ## Planned
 
 - **Calendar integration** — see upcoming warranty expirations
