@@ -19,6 +19,25 @@ for what each version added.
   directly from the add and edit forms on a phone; large images are
   downscaled in the browser before upload.
   ([PR #249](https://github.com/sassanix/Warracker/pull/249))
+- **Product photo first** — the photo upload opens the Add Warranty
+  form, so a receipt photo can be read while filling in the details.
+  ([Issue #146](https://github.com/sassanix/Warracker/issues/146))
+- **Other documents accept more file types** — PDFs and images can
+  now be attached, not just ZIP and RAR archives.
+  ([Issue #222](https://github.com/sassanix/Warracker/issues/222))
+- **No new claims on voided warranties** — claim creation is blocked
+  once a warranty is voided, with the reason shown in the claims
+  view; claims recorded before the void stay editable.
+- **Admin user management** — the Users list shows how each account
+  signs in (Local or OIDC), and an admin can edit a user's email
+  address.
+  ([Issue #134](https://github.com/sassanix/Warracker/issues/134))
+- **Database credential defaults deprecated** — `DB_USER`,
+  `DB_PASSWORD`, `DB_ADMIN_USER`, and `DB_ADMIN_PASSWORD` should be
+  set explicitly; the app warns at startup about any that are unset.
+  The built-in defaults still work in 1.0.5 and will be removed in
+  1.0.6.
+  ([PR #221](https://github.com/sassanix/Warracker/pull/221))
 
 ## Planned
 
