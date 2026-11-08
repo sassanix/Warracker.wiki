@@ -68,6 +68,12 @@ saving.
 
 ### Tab 1 — Product (box icon)
 
+- **Product Photo** (optional): the first field in the form. Three
+  ways to add one: **Choose Photo** (upload a PNG, JPG, WebP or GIF),
+  **Take Photo** (on a phone, opens the camera; large photos are
+  downscaled in the browser before upload), or **paste a photo URL**
+  and Warracker downloads and stores the image. The photo becomes
+  the card thumbnail; clicking it opens the full-size image.
 - **Product Name** (required) — the product, e.g. "Bosch Dishwasher".
 - **Product URL** (optional) — a link to the product page.
 - **Serial Numbers** — one or more; **Add another serial number** adds
@@ -94,22 +100,24 @@ saving.
 - **Currency** — the currency for this warranty's price. It defaults
   to your currency setting; a warranty priced in a different currency
   is excluded from the Total Value card on the status dashboard.
-- **Purchase Price** (optional) — feeds the Total Value statistic.
+- **Purchase Price** (optional): the price paid for the product,
+  not the cost of the warranty; for a warranty that came included
+  with a product, enter the product's price. Feeds the Total Value
+  statistic. The help icon next to the label explains this in the
+  form itself.
 - **Notes** (optional) — free text; notes are searchable.
 
 ### Tab 3 — Documents (file icon)
 
-- **Product Photo** (optional) — PNG, JPG, or WebP. The photo becomes
-  the card thumbnail; clicking it opens the full-size image.
 - **Invoice** — three ways to attach it: **Choose File** (upload a
   PDF or image, stored locally), **Store in Paperless-ngx** (when the
   integration is enabled — pick the storage radio, then
   **Browse Paperless-ngx Documents** to link an existing document),
   or **Or Link to Invoice URL** (paste an external link).
 - **Product Manual** (optional) — same three options as the invoice.
-- **Files (ZIP/RAR, Optional)** — an archive of extra files, uploaded
-  or linked by URL. These are "other" documents: owner/admin-only
-  even in global view.
+- **Files (Optional)**: PDFs, images, or ZIP/RAR archives of extra
+  files, uploaded or linked by URL. These are "other" documents:
+  owner/admin-only even in global view.
 
 ### Tab 4 — Tags (tag icon)
 
@@ -133,8 +141,10 @@ Watch the whole flow:
 Click the **pencil (Edit)** icon on a card. The edit form has the same
 five tabs as the add form, pre-filled, plus per-document
 **Delete Photo** / **Delete Invoice** / **Delete Manual** /
-**Delete Files** buttons in the Documents tab. Click **Save Changes**
-to apply, or **Cancel** to discard.
+**Delete Files** buttons in the Documents tab. In the edit form the
+product photo lives in the Documents tab, where the same three ways
+to set it apply (upload, Take Photo, or paste a photo URL). Click
+**Save Changes** to apply, or **Cancel** to discard.
 
 ![Edit warranty form](images/edit-warranty.png)
 
@@ -160,7 +170,7 @@ date-based status):
 - <img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/circle-gray.svg" width="14" alt="circle-gray icon"> **Archived** — kept for reference, excluded from the active
   views; find archived items with the Archived filter.
 
-The icons in the card header, left to right (in the Archived filter view, Archive becomes Unarchive):
+The card header actions (in the Archived filter view, Archive becomes Unarchive). In grid view, only Claims and Edit sit in the header; Archive, Void, Duplicate, and Delete live in the overflow menu (the ⋯ button), so product names get the full header width. In list and table views, every action is an icon in the header, left to right:
 
 | Icon | Button | What it does |
 | --- | --- | --- |
@@ -169,6 +179,7 @@ The icons in the card header, left to right (in the Archived filter view, Archiv
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/archive.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/archive.svg" width="16" alt="archive icon"></picture> | **Archive** | Asks for confirmation, then archives the warranty. Archived items are not deleted; use the Archived filter to find them again. |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/box-open.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/box-open.svg" width="16" alt="box-open icon"></picture> | **Unarchive** (archived view) | In the Archived filter view, the archive button becomes Unarchive, restoring the warranty to the main list. |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/ban.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/ban.svg" width="16" alt="ban icon"></picture> | **Void / Unvoid** | Marks the warranty void (or restores a voided one). Voiding never changes the expiration date. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/copy.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/copy.svg" width="16" alt="copy icon"></picture> | **Duplicate** | Opens the Add Warranty form prefilled with this warranty's details (name, dates, price, vendor, model, serial numbers, type, notes and tags), so a second, similar warranty takes seconds. Photos, documents and claims are not copied. |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/trash.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/trash.svg" width="16" alt="trash icon"></picture> | **Delete** | Asks for confirmation ("Are you sure? This action cannot be undone") and permanently deletes the warranty and its documents. |
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/search.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/search.svg" width="20" alt="search icon"></picture> Searching, filtering, and sorting
@@ -263,6 +274,11 @@ Click the **document (Claims)** icon on a card. The claims window
 shows the warranty (name, vendor, expiration, days remaining) and its
 claims, each with its status badge, dates, description, resolution,
 and documents.
+
+Claims belong to the user who added the warranty: only that user can
+create, edit or delete its claims. Admins can edit, archive or delete
+anyone's warranty, but they cannot file claims on another user's
+warranty; in global view, other users' claims are visible read-only.
 
 ![Claim with documents](images/claim-documents-2026.png)
 

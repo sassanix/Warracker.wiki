@@ -43,6 +43,13 @@ On every container start, the entrypoint waits for the database, runs any pendin
 
 PostgreSQL is required — there is no SQLite option.
 
+**Deprecated defaults (since 1.0.5):** if any of `DB_USER`,
+`DB_PASSWORD`, `DB_ADMIN_USER` or `DB_ADMIN_PASSWORD` is unset, the
+app still starts on the built-in default, but logs a deprecation
+warning naming the unset variables. Set all four explicitly. The
+built-in defaults are removed in 1.0.6, after which every
+installation must provide its own credentials.
+
 ## Security
 
 | Variable | Default | Notes |
