@@ -63,6 +63,11 @@ How it behaves:
   straight to the identity provider instead of showing the login
   page. Loop guards prevent redirect loops (e.g. after a failed
   login, you still see the page with the error).
+- **PKCE (from 1.0.7)** — when the provider's discovery document
+  advertises S256, the authorization code flow runs with PKCE, so an
+  intercepted code cannot be exchanged without a verifier only
+  Warracker holds. Providers that do not advertise S256 keep the
+  plain flow. This is automatic; there is no setting for it.
 
 One thing to note: OIDC matching is on the provider's subject +
 issuer, never on email alone — two accounts can't collide by sharing

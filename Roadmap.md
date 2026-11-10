@@ -23,6 +23,12 @@ for what each version added.
   from
   [PR #221](https://github.com/sassanix/Warracker/pull/221) and
   [issue #98](https://github.com/sassanix/Warracker/issues/98).
+- **PKCE (S256) for OIDC sign-in:** when the identity provider
+  advertises S256 in its discovery document, the authorization code
+  flow uses PKCE, which binds the code to a verifier only Warracker
+  holds. Providers without S256 support keep the current flow, and
+  there is nothing to configure. Tracked in
+  [issue #288](https://github.com/sassanix/Warracker/issues/288).
 
 ## Planned
 

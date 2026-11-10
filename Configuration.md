@@ -37,18 +37,19 @@ On every container start, the entrypoint waits for the database, runs any pendin
 | `DB_HOST` | `warrackerdb` | Service name of the database container |
 | `DB_PORT` | `5432` | |
 | `DB_NAME` | `warranty_db` | Must match the database container's database |
-| `DB_USER` / `DB_PASSWORD` | `warranty_user` / set in `.env` | App credentials |
-| `DB_ADMIN_USER` / `DB_ADMIN_PASSWORD` | `warracker_admin` / set in `.env` | Used for migrations and setup |
+| `DB_USER` / `DB_PASSWORD` | Required, no default | App credentials, set in `.env` |
+| `DB_ADMIN_USER` / `DB_ADMIN_PASSWORD` | Required, no default | Used for migrations and setup, set in `.env` |
 | `POSTGRES_DB` / `POSTGRES_USER` / `POSTGRES_PASSWORD` | Same as above | These configure the database container itself; keep them in sync with `DB_*` |
 
 PostgreSQL is required — there is no SQLite option.
 
-**Deprecated defaults (since 1.0.5):** if any of `DB_USER`,
-`DB_PASSWORD`, `DB_ADMIN_USER` or `DB_ADMIN_PASSWORD` is unset, the
-app still starts on the built-in default, but logs a deprecation
-warning naming the unset variables. Set all four explicitly. The
-built-in defaults are removed in 1.0.7, after which every
-installation must provide its own credentials.
+**Required credentials (1.0.7):** the built-in defaults for
+`DB_USER`, `DB_PASSWORD`, `DB_ADMIN_USER`, and `DB_ADMIN_PASSWORD`
+(deprecated in 1.0.5) are removed. All four must be set explicitly;
+if any is missing, startup stops with a message naming the missing
+variables. A `DATABASE_URL` containing a username and password can
+supply the app credentials (`DB_USER` and `DB_PASSWORD`); the two
+admin variables are still required, because migrations use them.
 
 ## Security
 
