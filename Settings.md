@@ -104,6 +104,10 @@ user do it from User Management instead (below).
 
 ![Admin Settings: Admin Actions and Site Settings](images/settings-admin.png)
 
+For the admin's workflows (setting up an instance for other people,
+managing users, handing over ownership), see the
+[Admin Guide](Admin-Guide).
+
 ### Admin Actions
 
 Six shortcut buttons, each running one job immediately:

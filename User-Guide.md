@@ -58,6 +58,10 @@ When you are signed out, the header instead shows **Login** and
   warranties (read-only for warranties they don't own). Claim documents
   and "other" documents stay owner/admin-only even in global view.
 
+Running an instance for other people is covered in the
+[Admin Guide](Admin-Guide); how sharing works day to day is covered
+in the [Multi-User Guide](Multi-User-Guide).
+
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/plus.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/plus.svg" width="20" alt="plus icon"></picture> Adding a warranty
 
 Click **Add New Warranty** (blue button, top right of the list). The

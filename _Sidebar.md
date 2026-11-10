@@ -1,6 +1,8 @@
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [User Guide](User-Guide)
+- [Admin Guide](Admin-Guide)
+- [Multi-User Guide](Multi-User-Guide)
 - [Paperless-ngx](Paperless-ngx)
 - [Authentication](Authentication)
 - [Notifications](Notifications)

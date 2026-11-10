@@ -28,6 +28,12 @@ Warracker is an open-source, self-hosted warranty tracker. It lets individuals a
   the dashboard, every field of the add/edit forms, cards, filters,
   views, tags, archiving, void status, claims, the status dashboard,
   and CSV import/export — with screenshots and tutorial GIFs.
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/user-shield.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/user-shield.svg" width="16" alt="user-shield icon"></picture> **[Admin Guide](Admin-Guide)** — running an instance
+  for other people: user management, sharing settings, site-wide
+  integrations, ownership, and routine maintenance.
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/users.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/users.svg" width="16" alt="users icon"></picture> **[Multi-User Guide](Multi-User-Guide)** — sharing one
+  instance with a household or team: what stays private, what global
+  view shares, and who can edit what.
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/key.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/key.svg" width="16" alt="key icon"></picture> **[Authentication](Authentication)** — local accounts, OIDC
   single sign-on, roles, and the global view.
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/bell.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/bell.svg" width="16" alt="bell icon"></picture> **[Notifications](Notifications)** — email and Apprise alerts,
