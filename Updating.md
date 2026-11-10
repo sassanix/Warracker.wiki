@@ -38,7 +38,7 @@ If the page still looks like the old version, hard-refresh: Ctrl+Shift+R (Window
 Images are published to `ghcr.io/sassanix/warracker`:
 
 - `main:latest` — the newest release.
-- `main:1.0.4` (and other plain version numbers, no `v` prefix) — a pinned release.
+- `main:1.0.5` (and other plain version numbers, no `v` prefix) — a pinned release.
 
 Pinning a version is the safer choice for a set-and-forget instance: you update when you choose to, after reading the release notes. `latest` is for tracking development closely.
 

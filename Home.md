@@ -60,8 +60,8 @@ Warracker is an open-source, self-hosted warranty tracker. It lets individuals a
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/code.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/code.svg" width="16" alt="code icon"></picture> **[Contributing](Contributing)** — how to contribute code
   and translations, and how to set up a development environment.
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/compass.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/compass.svg" width="16" alt="compass icon"></picture> **[Roadmap](Roadmap)** — what is planned
-  next: the 1.0.5 features, planned work, and the feature requests
-  under consideration.
+  next: the 1.0.6 work, longer-term planned work, and the feature
+  requests under consideration.
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/cubes.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/cubes.svg" width="16" alt="cubes icon"></picture> **[Proxmox](Proxmox)** — install with the community
   helper script: one command creates an LXC and installs Warracker
   in it, no Docker required.

@@ -276,7 +276,8 @@ Void from the card's circle icon when a warranty's conditions are
 broken before its expiration date — e.g. an unauthorized repair. The
 warranty keeps its expiration date, stays visible with a purple Void
 status, and drops out of every total, count, chart, and notification.
-Click the icon again (**Unvoid**) to restore it.
+New claims cannot be added while it is void (existing claims stay
+editable). Click the icon again (**Unvoid**) to restore it.
 
 Example: a voided warranty (purple, Void) next to an active one:
 
@@ -293,6 +294,9 @@ Claims belong to the user who added the warranty: only that user can
 create, edit or delete its claims. Admins can edit, archive or delete
 anyone's warranty, but they cannot file claims on another user's
 warranty; in global view, other users' claims are visible read-only.
+
+New claims cannot be added to a voided warranty; unvoid it first.
+Claims recorded before the void stay editable.
 
 ![Claim with documents](images/claim-documents-2026.png)
 

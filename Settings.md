@@ -229,7 +229,8 @@ admin-group synchronization on their next OIDC login.
 
 From **Show Users List** (or the users modal):
 
-- **Users List** — every account with username, email, and roles.
+- **Users List** — every account with username, email, provider
+  (Local, or the OIDC provider name), and roles.
 - **Edit User** — change a user's **Username** and **Email**, and
   flip two toggles: **Active Status** (deactivated users cannot sign
   in) and **Admin Status** (grant or revoke admin privileges).

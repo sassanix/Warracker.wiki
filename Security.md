@@ -16,7 +16,7 @@ Warracker holds your purchase history, receipts, and documents, so a few habits 
 
 ## Keep Warracker updated
 
-Security fixes ship in regular releases — for example, the 1.0.3 release fixed an authorization flaw in file downloads and a stored cross-site scripting issue, and 1.0.4 added access control for Paperless-ngx documents. Update promptly when a release mentions security, and read the release notes first. See [Updating](Updating).
+Security fixes ship in regular releases — for example, the 1.0.3 release fixed an authorization flaw in file downloads and a stored cross-site scripting issue, 1.0.4 added access control for Paperless-ngx documents, and 1.0.5 fixed several stored cross-site scripting issues. Update promptly when a release mentions security, and read the release notes first. See [Updating](Updating).
 
 ## Use HTTPS in production
 
