@@ -16,6 +16,7 @@
 - [Organizing](#-organizing)
   - [Tags](#tags)
   - [Views](#views)
+  - [Dark mode](#dark-mode)
   - [Scope: Personal vs Global](#scope-personal-vs-global)
   - [Archiving](#archiving)
   - [Void status](#void-status)
@@ -172,6 +173,8 @@ date-based status):
 
 The card header actions (in the Archived filter view, Archive becomes Unarchive). In grid view, only Claims and Edit sit in the header; Archive, Void, Duplicate, and Delete live in the overflow menu (the ⋯ button), so product names get the full header width. In list and table views, every action is an icon in the header, left to right:
 
+![Grid view card with the overflow menu open](images/grid-menu-2026.png)
+
 | Icon | Button | What it does |
 | --- | --- | --- |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/clipboard-list.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/clipboard-list.svg" width="16" alt="clipboard-list icon"></picture> | **Claims** | Opens the warranty's claims (see Claims below). |
@@ -241,6 +244,17 @@ remembered, and it is also the **Default View** setting in Settings:
   and Actions.
 
 ![Table view](images/table-view.png)
+
+### Dark mode
+
+The interface also has a dark theme, switched with the **Dark Mode**
+toggle in Settings → Preferences. The same views in dark mode:
+
+![Grid view, dark mode](images/dashboard-grid-dark-2026.png)
+
+![Table view, dark mode](images/table-view-dark-2026.png)
+
+![Status dashboard, dark mode](images/status-dashboard-dark-2026.png)
 
 ### Scope: Personal vs Global
 
