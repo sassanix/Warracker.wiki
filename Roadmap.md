@@ -8,27 +8,14 @@ for what each version added.
 
 ## Contents
 
-- [Next — 1.0.7](#next--107)
+- [Next — 1.0.8](#next--108)
 - [Planned](#planned)
 - [Under consideration](#under-consideration)
 - [Proposing something](#proposing-something)
 
-## Next — 1.0.7
+## Next — 1.0.8
 
-- **Database credential defaults removed:** `DB_USER`, `DB_PASSWORD`,
-  `DB_ADMIN_USER`, and `DB_ADMIN_PASSWORD` must be set explicitly.
-  The defaults were deprecated in 1.0.5, which logs a startup warning
-  naming any that are unset; 1.0.7 removes them (the removal was first
-  announced for 1.0.6, which shipped as a hotfix instead), completing the work
-  from
-  [PR #221](https://github.com/sassanix/Warracker/pull/221) and
-  [issue #98](https://github.com/sassanix/Warracker/issues/98).
-- **PKCE (S256) for OIDC sign-in:** when the identity provider
-  advertises S256 in its discovery document, the authorization code
-  flow uses PKCE, which binds the code to a verifier only Warracker
-  holds. Providers without S256 support keep the current flow, and
-  there is nothing to configure. Tracked in
-  [issue #288](https://github.com/sassanix/Warracker/issues/288).
+- **Team notes on warranties:** anyone who can view a warranty can add an attributed note entry (username and time shown); the main notes field stays owner-edited only.
 
 ## Planned
 
