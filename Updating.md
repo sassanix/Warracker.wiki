@@ -3,6 +3,7 @@
 ## Contents
 
 - [Before you update](#before-you-update)
+- [Version 1.0.7 notes](#version-107-notes)
 - [Docker Compose](#docker-compose)
 - [Choosing a version](#choosing-a-version)
 - [Unraid](#unraid)
@@ -13,6 +14,13 @@
 
 1. **Back up.** See [Backup and Restore](Backup-and-Restore) — a database dump plus the uploads folder. Updates are tested, but a backup is the only way back.
 2. **Read the release notes** for the version you are moving to, especially for breaking changes. Releases live on [GitHub](https://github.com/sassanix/Warracker/releases), and the [changelog](https://github.com/sassanix/Warracker/blob/main/CHANGELOG.md) lists every change.
+
+## Version 1.0.7 notes
+
+- **Database credentials are now required.** Before pulling 1.0.7, set `DB_USER` and `DB_PASSWORD` in `.env` (or a `DATABASE_URL` with a username and password). The admin pair is optional: omit both and no admin role is created. Installs that relied on the built-in defaults will not start until the values are set.
+- **Password reset links issued before the upgrade stop working.** Request a fresh link after upgrading.
+- **One failed SSO sign-in after the upgrade is expected for some users.** A stale cached redirect page fails once, then sign-in works.
+- **CSV imports that relied on flexible numeric dates need their dates rewritten.** Only ISO and named-month dates are accepted now.
 
 ## Docker Compose
 
