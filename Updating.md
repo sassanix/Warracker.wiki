@@ -3,6 +3,7 @@
 ## Contents
 
 - [Before you update](#before-you-update)
+- [Version 1.0.8 notes](#version-108-notes)
 - [Version 1.0.7 notes](#version-107-notes)
 - [Docker Compose](#docker-compose)
 - [Choosing a version](#choosing-a-version)
@@ -14,6 +15,16 @@
 
 1. **Back up.** See [Backup and Restore](Backup-and-Restore) — a database dump plus the uploads folder. Updates are tested, but a backup is the only way back.
 2. **Read the release notes** for the version you are moving to, especially for breaking changes. Releases live on [GitHub](https://github.com/sassanix/Warracker/releases), and the [changelog](https://github.com/sassanix/Warracker/blob/main/CHANGELOG.md) lists every change.
+
+## Version 1.0.8 notes
+
+- **Two migrations run automatically.** Version 1.0.8 adds tables for team note entries and warranty expiry history. Back up first, then update normally; the container runs pending migrations on startup.
+- **Product photo fetching no longer follows environment proxy settings.** Photo-by-URL fetches connect directly to the validated address so a proxy cannot resolve the hostname itself. Installs that relied on an environment proxy for outbound photo fetches will fetch directly instead.
+- **Paperless-ngx 3.x uploads and duplicate notifications are fixed.** No settings change is needed for either fix.
+- **API tokens must use the Authorization header.** Query-string and form-field JWT fallbacks are rejected. The web UI already uses the header; scripts or integrations that put tokens in URLs must switch.
+- **Local account self-deletion asks for the current password.** Passwordless OIDC accounts are unaffected.
+- **Proxy header trust is stricter by default.** Deployments behind a public-address proxy should set `TRUST_PROXY_HEADERS=true` or `GUNICORN_FORWARDED_ALLOW_IPS` as appropriate.
+- **Paperless strict ownership is opt-in.** The new **Restrict Pre-Existing Documents to Admins** toggle is off by default.
 
 ## Version 1.0.7 notes
 

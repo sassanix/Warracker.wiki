@@ -10,7 +10,7 @@ Warracker is an open-source, self-hosted warranty tracker. It lets individuals a
 
 ## Key features
 
-- Centralized warranty management with purchase dates, durations, notes, and product photos
+- Centralized warranty management with purchase dates, durations, notes, team notes, expiry change history, and product photos
 - Expiration monitoring with proactive alerts via email or Apprise (Discord, Slack, and 100+ other services)
 - Document storage, local or via Paperless-ngx integration
 - Warranty claims with statuses, dates, resolutions, and attached documents

@@ -96,8 +96,9 @@ was updated.
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/exclamation-triangle.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/exclamation-triangle.svg" width="20" alt="exclamation-triangle icon"></picture> Danger Zone
 
 **Delete Account** — permanently deletes your account and *all* of
-its data (warranties, documents, claims, tags). A confirmation dialog
-asks you to confirm; this cannot be undone. Admins deleting *another*
+its data (warranties, documents, claims, tags). Local accounts confirm
+their current password first; passwordless OIDC accounts use the
+confirmation dialog. This cannot be undone. Admins deleting *another*
 user do it from User Management instead (below).
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/user-shield.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/user-shield.svg" width="20" alt="user-shield icon"></picture> Admin Settings (admins only)
@@ -179,6 +180,9 @@ See [Authentication](Authentication) for the concepts.
   Tokens.
 - **View Documents in Warracker** — when on, Paperless documents open
   inside Warracker; when off, they open in the Paperless-ngx UI.
+- **Restrict Pre-Existing Documents to Admins** — off by default. When
+  on, standard users cannot claim Paperless documents that existed
+  before Warracker tracked them; admins can still link them.
 - **Connection Testing** — three admin-only checks: **Test
   Connection** (reachability + credentials), **Debug Config**
   (what Warracker thinks is configured), and **Test Upload** (push a

@@ -8,14 +8,9 @@ for what each version added.
 
 ## Contents
 
-- [Next — 1.0.8](#next--108)
 - [Planned](#planned)
 - [Under consideration](#under-consideration)
 - [Proposing something](#proposing-something)
-
-## Next — 1.0.8
-
-- **Team notes on warranties:** anyone who can view a warranty can add an attributed note entry (username and time shown); the main notes field stays owner-edited only.
 
 ## Planned
 

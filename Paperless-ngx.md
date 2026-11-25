@@ -92,7 +92,9 @@ the integration is on, and the document is titled
   scoped to documents you own or already reference, and linking a
   document owned by someone else is rejected (a `403` error).
 - The **first user to link** a document nobody owns or references
-  yet becomes its owner in Warracker.
+  yet becomes its owner in Warracker, unless **Restrict Pre-Existing
+  Documents to Admins** is on. With that setting on, standard users
+  cannot claim pre-existing unowned documents.
 - **Admins are unscoped** — they see the whole Paperless-ngx
   library.
 - **Claim documents and "other" documents are owner/admin-only**,
@@ -100,7 +102,9 @@ the integration is on, and the document is titled
   exposes another user's claim files.
 - The Paperless **debug endpoints are admin-only**.
 
-One honest limitation: a Paperless-ngx document that was never
-uploaded or linked through Warracker can be claimed by the first
-Warracker user who links it. Fully closing that gap needs per-user
-Paperless-ngx tokens, which is a planned feature, not yet built.
+One honest limitation: with strict ownership off, a Paperless-ngx
+document that was never uploaded or linked through Warracker can be
+claimed by the first Warracker user who links it. Turn on **Restrict
+Pre-Existing Documents to Admins** to close that path for standard
+users. Fully per-user Paperless-ngx tokens remain a planned feature,
+not yet built.

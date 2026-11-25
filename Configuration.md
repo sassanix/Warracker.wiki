@@ -134,6 +134,7 @@ Apprise can also be configured in the Settings UI; these variables set the deplo
 | Variable | Default | Notes |
 |---|---|---|
 | `DISABLE_NGINX` | `false` | Set to `true` to run Gunicorn directly on port 5000 without the container's nginx — useful if your own reverse proxy handles static files and TLS. Publish port 5000 in that case. |
+| `GUNICORN_FORWARDED_ALLOW_IPS` | `127.0.0.1,::1` | Proxy addresses Gunicorn trusts for forwarded headers. With `DISABLE_NGINX=true`, private proxy ranges are trusted by default; set this explicitly for unusual proxy layouts. |
 | `PHOTO_FETCH_TIMEOUT_SECONDS` | `60` | Total deadline in seconds for a photo-by-URL fetch, covering redirects and the body read. |
 | `FLASK_ENV` | `production` | `development` enables debug mode; never use it in production. |
 | `FLASK_DEBUG` | `false` | |

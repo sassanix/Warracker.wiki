@@ -151,6 +151,12 @@ product photo lives in the Documents tab, where the same three ways
 to set it apply (upload, Take Photo, or paste a photo URL). Click
 **Save Changes** to apply, or **Cancel** to discard.
 
+If you change the expiration date, duration, or lifetime status, the
+Warranty Details tab shows an optional reason field for that change.
+Saving records the previous value, new value, editor, time, and reason
+in the warranty's expiry history. Claims do not move expiration dates
+automatically; edit the warranty itself when coverage changes.
+
 ![Edit warranty form](images/edit-warranty.png)
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/th-large.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/th-large.svg" width="20" alt="th-large icon"></picture> Warranty cards — what you see, and what each button does
@@ -159,6 +165,19 @@ Each card shows: the product name, **Age** (time since purchase),
 **Warranty** (duration), **Warranty Ends** (expiration date),
 **Price**, **Vendor**, and a bottom bar with either **days remaining**
 or the status. Clicking the photo thumbnail opens the full-size image.
+
+Cards always show a **Notes** link. It opens the warranty notes and
+the team note thread; when team notes exist, the link shows their
+count. Anyone who can view the warranty can add a team note, and each
+entry shows who added it and when. The warranty's own notes field
+stays editable only by the owner or an admin. A team note can be
+deleted by its author, the warranty owner, or an admin.
+
+When a warranty has recorded expiry changes, a small history badge
+appears next to **Warranty Ends**. Click it to see the expiry history:
+previous value, new value, editor, time, and the reason when one was
+given. The same history appears in the Edit Warranty modal and on the
+Status page.
 
 Status colors (highest precedence first: Archived, then Void, then the
 date-based status):

@@ -47,9 +47,10 @@ If the admin enables **Global View**, a second scope appears:
 - Switch **Scope** to **Global** to see every user's warranties in
   the same grid, list, and table views, and a combined status
   dashboard.
-- Other users' warranties are **read-only** for you. You can open
-  them, see their photos, and open shared documents (product photos,
-  invoices, and manuals).
+- Other users' warranties are **read-only** for you, with one
+  exception: you can add team note entries to warranties you can view.
+  You can open them, see their photos, and open shared documents
+  (product photos, invoices, and manuals).
 - Some things are **never shared**, even in global view: **claim
   documents** and **"other" documents** stay visible only to the
   warranty's owner and to admins.
@@ -72,6 +73,11 @@ stays fully separate.
   the warranty. Only that user can create, edit, or delete claims on
   it, not even an admin can file a claim on someone else's warranty.
   In global view, other users' claims are visible, but read-only.
+- **Team notes are shared annotations.** Anyone who can view a
+  warranty can add a team note entry. Each entry shows its author and
+  time. The entry author, the warranty owner, or an admin can delete
+  an entry. Team notes do not change the warranty's own notes field,
+  which remains owner/admin edited.
 - New claims cannot be added to a **voided** warranty at all; the
   warranty has to be unvoided first. Claims recorded before the void
   stay editable.
