@@ -24,6 +24,7 @@
 - **API tokens must use the Authorization header.** Query-string and form-field JWT fallbacks are rejected. The web UI already uses the header; scripts or integrations that put tokens in URLs must switch.
 - **Local account self-deletion asks for the current password.** Passwordless OIDC accounts are unaffected.
 - **Proxy header trust is stricter by default.** Deployments behind a public-address proxy should set `TRUST_PROXY_HEADERS=true` or `GUNICORN_FORWARDED_ALLOW_IPS` as appropriate.
+- **OIDC redirect URIs follow the configured public URL.** If your OIDC provider registered an `http://<your-domain>/api/oidc/callback` redirect URI while `FRONTEND_URL` or `APP_BASE_URL` uses `https://`, update the provider's Authorized Redirect URI to `https://<your-domain>/api/oidc/callback` to avoid `redirect_uri_mismatch`.
 - **Paperless strict ownership is opt-in.** The new **Restrict Pre-Existing Documents to Admins** toggle is off by default.
 
 ## Version 1.0.7 notes

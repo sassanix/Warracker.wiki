@@ -75,9 +75,11 @@ stays fully separate.
   In global view, other users' claims are visible, but read-only.
 - **Team notes are shared annotations.** Anyone who can view a
   warranty can add a team note entry. Each entry shows its author and
-  time. The entry author, the warranty owner, or an admin can delete
-  an entry. Team notes do not change the warranty's own notes field,
-  which remains owner/admin edited.
+  time. Team notes default to newest first, with a sort control in
+  the notes modal for Newest first or Oldest first. The entry author,
+  the warranty owner, or an admin can delete an entry. Team notes do
+  not change the warranty's own notes field, which remains
+  owner/admin edited.
 - New claims cannot be added to a **voided** warranty at all; the
   warranty has to be unvoided first. Claims recorded before the void
   stay editable.

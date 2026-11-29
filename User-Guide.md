@@ -169,7 +169,9 @@ or the status. Clicking the photo thumbnail opens the full-size image.
 Cards always show a **Notes** link. It opens the warranty notes and
 the team note thread; when team notes exist, the link shows their
 count. Anyone who can view the warranty can add a team note, and each
-entry shows who added it and when. The warranty's own notes field
+entry shows who added it and when. Team notes default to newest
+first, and the notes modal has a sort control to switch between
+Newest first and Oldest first. The warranty's own notes field
 stays editable only by the owner or an admin. A team note can be
 deleted by its author, the warranty owner, or an admin.
 
