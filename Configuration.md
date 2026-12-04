@@ -117,6 +117,8 @@ When you put Warracker behind a reverse proxy, set both to the public `https://`
 
 The redirect URI to register at your provider is your public URL plus `/oidc/callback`. Full behavior is documented in [Authentication](Authentication).
 
+Environment variables win over Settings for OIDC. When an OIDC variable is set, the matching Settings field is locked and shows the environment value, except the client secret stays hidden. A Settings-saved OIDC Admin Group applies on login when `OIDC_ADMIN_GROUP` is not set.
+
 ## Apprise notifications
 
 Apprise can also be configured in the Settings UI; these variables set the deployment-time values.
