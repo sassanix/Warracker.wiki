@@ -24,6 +24,8 @@ Backup ZIP export is a per-user warranty backup with local document files. It is
 
 Use **Data → Backup ZIP** to download a ZIP for the signed-in user's warranties. The archive contains `warranties.csv`, `manifest.json`, and local invoice, manual, other document, product photo, and claim document files for the exported warranties.
 
+![Backup ZIP in the Data menu](https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/backup-zip-menu-desktop.png)
+
 Use **Data → Import** and choose the ZIP file to restore it. Warracker creates new warranties for the importing user, restores local documents and claims, and relinks Paperless-ngx documents only when that user is allowed to link them. Existing warranties are not overwritten. Duplicate product names with the same purchase date get a suffix such as `(1)`.
 
 The ZIP is not encrypted. Store it like other sensitive backups. Backup ZIP uploads follow the configured upload limits.

@@ -396,6 +396,10 @@ Backup ZIP is a per-user warranty backup. It includes the warranties
 owned by the signed-in user, even when Global view is showing other
 users' warranties.
 
+![Backup ZIP in the Data menu](https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/backup-zip-menu-desktop.png)
+
+![Backup ZIP in the mobile Data menu](https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/backup-zip-menu-mobile.png)
+
 The ZIP contains `warranties.csv`, `manifest.json`, and local invoice,
 manual, other document, product photo, and claim document files for
 the exported warranties. Paperless-ngx documents are not copied into
