@@ -83,7 +83,7 @@ No. Warracker never deletes anything from Paperless-ngx. Deleting a warranty or 
 
 ## Can I export everything, files included, as one archive?
 
-Not yet. CSV export covers all warranty data but not the uploaded files. A full backup is a database dump plus a copy of the uploads folder — see [Backup and Restore](Backup-and-Restore). A single-archive export is an open feature request.
+Yes, for your own warranties. **Data → Backup ZIP** downloads a ZIP with the warranty CSV, local document files, and restore metadata. **Data → Import** can restore that ZIP. It is not a full instance backup, and Paperless-ngx originals stay in Paperless-ngx. A full backup is still a database dump plus a copy of the uploads folder. See [Backup and Restore](Backup-and-Restore).
 
 ## My CSV import fails or imports nothing — what does the file need?
 

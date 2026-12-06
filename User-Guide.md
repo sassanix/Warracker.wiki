@@ -382,11 +382,43 @@ Open it from the header's **Status** link. It shows:
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/file-csv.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/file-csv.svg" width="20" alt="file-csv icon"></picture> CSV import and export
 
-**Data** (database icon) in the toolbar has two options:
+**Data** (database icon) in the toolbar has three options:
 
-- **Import** — opens a file picker for a CSV file. The field
-  reference is below.
+- **Import** — opens a file picker for a CSV file or a Backup ZIP
+  file. The CSV field reference is below.
 - **Export** — downloads your warranties as a CSV file.
+- **Backup ZIP** — downloads a ZIP archive with the warranty CSV,
+  local document files, and restore metadata for your warranties.
+
+### Backup ZIP
+
+Backup ZIP is a per-user warranty backup. It includes the warranties
+owned by the signed-in user, even when Global view is showing other
+users' warranties.
+
+The ZIP contains `warranties.csv`, `manifest.json`, and local invoice,
+manual, other document, product photo, and claim document files for
+the exported warranties. Paperless-ngx documents are not copied into
+the ZIP. The manifest records their Paperless IDs so Warracker can
+relink them during import when the importing user is allowed to link
+those documents.
+
+To restore a Backup ZIP, use **Data → Import** and choose the ZIP
+file. Warracker creates new warranties for the importing user. It does
+not overwrite existing warranties. If a product name and purchase date
+already exist, the imported warranty gets a suffix such as `(1)`,
+matching CSV import behavior. Import restores tags, serial numbers,
+archived and voided state, local documents, claims, and claim
+documents. Documents or Paperless links that cannot be restored are
+reported as skipped.
+
+Backup ZIP is not a full instance backup. It does not include users,
+settings, team notes, expiration change history, custom tag colors,
+or files that are not attached to an exported warranty. For a complete
+instance backup, use the database and uploads backup in
+[Backup and Restore](Backup-and-Restore). The ZIP is not encrypted,
+so store it like other sensitive backups. Backup ZIP uploads follow
+the configured upload limits.
 
 ### Import field reference
 

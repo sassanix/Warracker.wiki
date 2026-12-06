@@ -9,13 +9,24 @@ Back up a third thing too: your **`.env` file**. It holds the database passwords
 
 CSV export is a useful extra safety net for warranty data, but it does **not** include uploaded files, so it is not a substitute for a real backup.
 
+Backup ZIP export is a per-user warranty backup with local document files. It is useful for moving or restoring one user's warranties, but it is not a full instance backup. It does not include users, settings, team notes, expiration change history, custom tag colors, Paperless-ngx originals, or files that are not attached to an exported warranty. A complete backup still covers the database, uploads folder, and `.env` file.
+
 ## Contents
 
+- [Backup ZIP export and import](#backup-zip-export-and-import)
 - [Backing up the database](#backing-up-the-database)
 - [Backing up the uploads](#backing-up-the-uploads)
 - [Automating backups](#automating-backups)
 - [Restoring](#restoring)
 - [Two things that trip people up](#two-things-that-trip-people-up)
+
+## Backup ZIP export and import
+
+Use **Data → Backup ZIP** to download a ZIP for the signed-in user's warranties. The archive contains `warranties.csv`, `manifest.json`, and local invoice, manual, other document, product photo, and claim document files for the exported warranties.
+
+Use **Data → Import** and choose the ZIP file to restore it. Warracker creates new warranties for the importing user, restores local documents and claims, and relinks Paperless-ngx documents only when that user is allowed to link them. Existing warranties are not overwritten. Duplicate product names with the same purchase date get a suffix such as `(1)`.
+
+The ZIP is not encrypted. Store it like other sensitive backups. Backup ZIP uploads follow the configured upload limits.
 
 ## Backing up the database
 

@@ -24,7 +24,6 @@ issue are the clearest signal for what should come next:
 
 - [Export a warranty as PDF](https://github.com/sassanix/Warracker/issues/152)
 - [Merging when importing a CSV](https://github.com/sassanix/Warracker/issues/179)
-- [Backup / exporting everything](https://github.com/sassanix/Warracker/issues/182)
 - [Tracking maintenance, spare parts, and licenses](https://github.com/sassanix/Warracker/issues/261)
 - [Multi-user Paperless integration via a service account](https://github.com/sassanix/Warracker/issues/210)
 - [Linking an OIDC identity to an existing account, with password confirmation](https://github.com/sassanix/Warracker/issues/202)
