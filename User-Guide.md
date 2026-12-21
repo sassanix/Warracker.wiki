@@ -5,12 +5,16 @@
 - [Header and navigation](#-header-and-navigation)
 - [Accounts and roles](#-accounts-and-roles)
 - [Adding a warranty](#-adding-a-warranty)
+  - [Scan the invoice first (OCR)](#scan-the-invoice-first-ocr)
   - [Tab 1 — Product (box icon)](#tab-1--product-box-icon)
   - [Tab 2 — Warranty (shield icon)](#tab-2--warranty-shield-icon)
   - [Tab 3 — Documents (file icon)](#tab-3--documents-file-icon)
   - [Tab 4 — Tags (tag icon)](#tab-4--tags-tag-icon)
   - [Tab 5 — Summary (checkmark icon)](#tab-5--summary-checkmark-icon)
 - [Editing a warranty](#-editing-a-warranty)
+- [Exporting one warranty, and QR codes](#-exporting-one-warranty-and-qr-codes)
+  - [QR code for a warranty](#qr-code-for-a-warranty)
+  - [Scan QR in the app](#scan-qr-in-the-app)
 - [Warranty cards — what you see, and what each button does](#-warranty-cards--what-you-see-and-what-each-button-does)
 - [Searching, filtering, and sorting](#-searching-filtering-and-sorting)
 - [Organizing](#-organizing)
@@ -25,6 +29,7 @@
   - [Claim documents](#claim-documents)
 - [Status dashboard](#-status-dashboard)
 - [CSV import and export](#-csv-import-and-export)
+  - [Duplicate detection on import](#duplicate-detection-on-import)
   - [Import field reference](#import-field-reference)
 - [Languages](#-languages)
   - [Supported languages](#supported-languages)
@@ -71,6 +76,57 @@ saving.
 
 ![Add New Warranty form](images/add-warranty.png)
 
+### Scan the invoice first (OCR)
+
+Have the invoice handy? The top of the first tab offers **Scan
+invoice** before you type anything: "Have the invoice? Scan it and
+we will fill this in." Pick an invoice image or PDF (or take a photo
+on your phone) and Warracker reads it on the server with Tesseract
+OCR. Nothing leaves your instance.
+
+![Scan invoice banner at the top of the Add Warranty form](https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/invoice-scan-first-desktop.png)
+
+![Scan invoice banner on mobile](https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/invoice-scan-first-mobile.png)
+
+A review step shows what was found before anything is applied:
+product name, vendor, purchase date, purchase price, currency, model
+number, and serial numbers, each with a confidence indicator. On a
+multi-item receipt, a line-item picker lets you choose which item
+this warranty is for. Confirm with **Use these values** and the form
+is pre-filled, with the scanned file attached as the invoice
+document. Warranty duration and expiration stay manual, and OCR
+never creates a warranty by itself, so check the values and finish
+the form as usual.
+
+![Invoice OCR review step with confidence indicators](https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/invoice-ocr-review-desktop.png)
+
+![Invoice OCR review step on mobile](https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/invoice-ocr-review-mobile.png)
+
+![Add Warranty form pre-filled from the scanned invoice](https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/invoice-ocr-prefilled-desktop.png)
+
+Good to know:
+
+- The same **Scan invoice** button also sits in the Documents tab
+  (Tab 3) and in the Edit Warranty form, so you can scan later or
+  replace an invoice on an existing warranty.
+- PDFs are scanned up to the first 5 pages. Handwriting is not read;
+  a clear, straight photo or scan works best.
+- Invoice-style layouts are handled: a product name on its own line
+  is found, the labelled item price or subtotal is preferred over
+  the tax-inclusive grand total, and an explicit currency code on
+  the invoice (for example CAD) wins over a bare `$`.
+- Multi-language invoices are supported. The Docker image bundles
+  all 21 Tesseract language packs matching the interface languages,
+  your interface language is included automatically, and admins can
+  add more with `OCR_LANGUAGES` (see
+  [Configuration](Configuration#invoice-ocr)).
+- If OCR is unavailable on your install, the scan buttons hide
+  themselves and normal invoice upload works as before. Non-Docker
+  installs need Tesseract and Poppler installed for scanning.
+
+![Scan invoice button in the Edit Warranty form](https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/invoice-ocr-edit-desktop.png)
+
+
 ### Tab 1 — Product (box icon)
 
 - **Product Photo** (optional): the first field in the form. Three
@@ -114,7 +170,9 @@ saving.
 
 ### Tab 3 — Documents (file icon)
 
-- **Invoice** — three ways to attach it: **Choose File** (upload a
+- **Invoice**: the **Scan invoice** button here reads the invoice
+  with OCR and pre-fills the form (see Scan the invoice first
+  above). To attach it manually, three ways: **Choose File** (upload a
   PDF or image, stored locally), **Store in Paperless-ngx** (when the
   integration is enabled — pick the storage radio, then
   **Browse Paperless-ngx Documents** to link an existing document),
@@ -210,6 +268,53 @@ The card header actions (in the Archived filter view, Archive becomes Unarchive)
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/copy.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/copy.svg" width="16" alt="copy icon"></picture> | **Duplicate** | Opens the Add Warranty form prefilled with this warranty's details (name, dates, price, vendor, model, serial numbers, type, notes and tags), so a second, similar warranty takes seconds. Photos, documents and claims are not copied. |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/trash.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/trash.svg" width="16" alt="trash icon"></picture> | **Delete** | Asks for confirmation ("Are you sure? This action cannot be undone") and permanently deletes the warranty and its documents. |
 
+## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/file-alt.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/file-alt.svg" width="20" alt="file-alt icon"></picture> Exporting one warranty, and QR codes
+
+Every warranty card's overflow menu (grid, list, and table views)
+has an **Export** submenu for that single warranty:
+
+- **Export PDF**: a printable summary with the warranty details,
+  claims, document list, product photo, and its QR code.
+- **Export Excel**: `Warranty`, `Claims`, and `Documents` sheets.
+- **Export CSV**: one row, same columns as the bulk CSV export.
+- **Export ZIP**: the CSV, PDF, and Excel files plus the QR code
+  image and the warranty's local documents and photos in one
+  archive. Paperless-ngx originals are listed in the archive, not
+  downloaded.
+
+![Export submenu on a warranty card](https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/single-warranty-export-desktop.png)
+
+![Export submenu on mobile](https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/single-warranty-export-mobile.png)
+
+Under Global view, exports of other users' warranties leave out
+their private "other" documents and claim records, matching what
+you can see in the app.
+
+### QR code for a warranty
+
+**Show QR code** in the same menu opens the warranty's QR code. It
+links straight to that warranty, so scanning it with a phone opens
+the warranty after sign-in. The modal also offers **Copy link** and
+**Download PNG**, handy for printing a label for the product or its
+box. On a home network, the link uses the address you reached
+Warracker on, so phone scans over your LAN work without extra
+configuration.
+
+![QR code modal with Copy link and Download PNG](https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/qr-code-modal-desktop.png)
+
+### Scan QR in the app
+
+The **Scan QR** button in the warranties header opens an in-app
+scanner: point the camera at a Warracker QR label, or upload an
+image of one, and the warranty opens without leaving the page.
+Camera scanning needs a browser with `BarcodeDetector` support
+(Chrome and Edge qualify; where it is missing, the scanner explains
+that and image upload still works).
+
+![Scan QR button in the warranties header](https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/scan-qr-header-desktop.png)
+
+![Scan QR button in the mobile header](https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/scan-qr-header-mobile.png)
+
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/search.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/search.svg" width="20" alt="search icon"></picture> Searching, filtering, and sorting
 
 Above the list, left to right:
@@ -269,6 +374,8 @@ remembered, and it is also the **Default View** setting in Settings:
   and Actions.
 
 ![Table view](images/table-view.png)
+
+![List view with product photo](https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/list-view-photo.png)
 
 ### Dark mode
 
@@ -424,6 +531,28 @@ instance backup, use the database and uploads backup in
 so store it like other sensitive backups. Backup ZIP uploads follow
 the configured upload limits.
 
+### Duplicate detection on import
+
+Importing a CSV or Backup ZIP previews the file first. When rows
+match warranties you already have (same product name and purchase
+date), or repeat inside the file itself, a **Resolve duplicate
+warranties** step opens before anything is written. Each duplicate
+shows the existing warranty and the incoming row side by side, with
+four choices: **Keep existing** (skip the row, the default),
+**Overwrite existing** (update it in place), **Choose fields**
+(pick individual differing fields from either side), or **Keep
+both** (import as a copy with a `(1)` suffix). Bulk buttons apply
+one choice to every duplicate at once. Clean imports with no
+duplicates go straight through with no extra clicks.
+
+![Resolve duplicate warranties step during import](https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/import-duplicates-desktop.png)
+
+![Resolve duplicate warranties on mobile](https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/import-duplicates-mobile.png)
+
+Note that this replaces the old behavior described above for Backup
+ZIP restores: matching warranties are now resolved interactively
+instead of always getting a suffix.
+
 ### Import field reference
 
 | Field Name     | Format / Example                          | Required?                                              | Notes                                                                 |
@@ -447,7 +576,7 @@ the configured upload limits.
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/dark/globe.svg"><img src="https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/icons/globe.svg" width="20" alt="globe icon"></picture> Languages
 
-The interface is available in 20 languages, switched from
+The interface is available in 21 languages, switched from
 **Settings → Preferences → Language**. Warranty data itself (product
 names, notes) is never translated — only the interface text.
 
@@ -456,6 +585,7 @@ names, notes) is never translated — only the interface text.
 | Language | Code | Native Name | Notes |
 |---|---:|---|---|
 | <img src="https://flagcdn.com/16x12/sa.png" width="16" height="12" alt="SA"> Arabic | ar | العربية | *RTL Support* |
+| <img src="https://flagcdn.com/16x12/dk.png" width="16" height="12" alt="DK"> Danish | da | Dansk | |
 | <img src="https://flagcdn.com/16x12/cz.png" width="16" height="12" alt="CZ"> Czech | cs | Čeština | |
 | <img src="https://flagcdn.com/16x12/de.png" width="16" height="12" alt="DE"> German | de | Deutsch | |
 | <img src="https://flagcdn.com/16x12/gb.png" width="16" height="12" alt="GB"> English | en | English | *Default* |
@@ -482,3 +612,7 @@ names, notes) is never translated — only the interface text.
 - **User Preference:** Saves individual language choice to user profile
 - **Native Names:** Dropdown displays language names in native scripts for clarity
 - **Instant Switching:** Change languages in real-time without page reload
+
+![Dashboard in Danish](https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/danish-dashboard.png)
+
+![Danish selected in Settings](https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/danish-settings.png)

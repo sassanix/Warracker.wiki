@@ -18,6 +18,7 @@ Copy `Docker/.env.example` (also available as `env.example` at the repository ro
 - [Performance](#performance)
 - [OIDC / SSO](#oidc--sso)
 - [Apprise notifications](#apprise-notifications)
+- [Invoice OCR](#invoice-ocr)
 - [Advanced](#advanced)
 
 ## How it works
@@ -130,6 +131,21 @@ Apprise can also be configured in the Settings UI; these variables set the deplo
 | `APPRISE_EXPIRATION_DAYS` | `7,30` | Days before expiry to notify. |
 | `APPRISE_NOTIFICATION_TIME` | `09:00` | Time of day (`HH:MM`). |
 | `APPRISE_TITLE_PREFIX` | `[Warracker]` | Prefix for notification titles. |
+
+## Invoice OCR
+
+Invoice scanning (see the
+[User Guide](User-Guide#scan-the-invoice-first-ocr)) runs on the
+server with Tesseract. The Docker image bundles Tesseract, Poppler,
+and all 21 language packs matching the interface languages, so
+scanning works out of the box and the image is larger than it used
+to be. Non-Docker installs need Tesseract and Poppler
+(`poppler-utils`) installed; without them the scan buttons hide and
+normal invoice upload still works.
+
+| Variable | Default | Notes |
+|---|---|---|
+| `OCR_LANGUAGES` | `eng` | `+`-separated Tesseract language packs to scan with, for example `eng+deu+fra`. At most 4 installed packs are used at once, and the signed-in user's interface language pack is included automatically when installed. The Unraid template exposes this as an optional field. |
 
 ## Advanced
 

@@ -3,6 +3,7 @@
 ## Contents
 
 - [Before you update](#before-you-update)
+- [Version 1.1.0 notes](#version-110-notes)
 - [Version 1.0.8 notes](#version-108-notes)
 - [Version 1.0.7 notes](#version-107-notes)
 - [Docker Compose](#docker-compose)
@@ -15,6 +16,39 @@
 
 1. **Back up.** See [Backup and Restore](Backup-and-Restore) — a database dump plus the uploads folder. Updates are tested, but a backup is the only way back.
 2. **Read the release notes** for the version you are moving to, especially for breaking changes. Releases live on [GitHub](https://github.com/sassanix/Warracker/releases), and the [changelog](https://github.com/sassanix/Warracker/blob/main/CHANGELOG.md) lists every change.
+
+## Version 1.1.0 notes
+
+- **Back up first.** Three migrations run automatically on startup
+  (060, 061, and 062). The container applies them for you; a backup
+  is still the only way back.
+- **Paperless strict ownership turns on at upgrade.** Migration 060
+  enables **Restrict Pre-Existing Documents to Admins** once,
+  including on installs where it was deliberately off. If you run a
+  trusted shared Paperless instance and want the old behavior, turn
+  it off again in Settings after updating. Documents uploaded
+  through Warracker and already-owned documents are unaffected.
+- **Global view is read-only for non-owners, enforced everywhere.**
+  Non-owners can no longer add team notes or see claim records on
+  other users' warranties. Reading warranties and team notes under
+  Global view still works.
+- **OIDC email changes need verification.** A returning SSO login
+  only updates the account email when the provider marks it
+  verified and no other account uses that address. Unverified
+  changes are ignored and the stored email is kept.
+- **Sessions and password checks are stricter.** Tokens without the
+  full claim set are rejected, and password verification,
+  registration, and password reset are rate limited. Expect to sign
+  in again after updating.
+- **The Docker image is larger.** It now bundles Tesseract, Poppler,
+  and all 21 OCR language packs for invoice scanning. Non-Docker
+  installs need Tesseract and Poppler installed to use scanning;
+  without them the scan buttons hide. See
+  [Configuration](Configuration#invoice-ocr) for `OCR_LANGUAGES`.
+- **SSO and password resets work on non-UTC databases.** Auth
+  timestamps are timezone aware from this release, so PostgreSQL
+  sessions outside UTC no longer break SSO login codes or password
+  resets.
 
 ## Version 1.0.8 notes
 
