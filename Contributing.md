@@ -47,7 +47,7 @@ The frontend is static files in `frontend/` — serve that directory with any st
 
 ## Translating
 
-The interface is translated into 20 languages. Translations live in `locales/` and are compiled with Babel (`pybabel compile`). To add or fix a language:
+The interface is translated into 21 languages. Translations live in `locales/` and are compiled with Babel (`pybabel compile`). To add or fix a language:
 
 1. Edit the relevant `.po` file in `locales/`.
 2. Compile and check the result in the running app before submitting.

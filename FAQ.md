@@ -17,6 +17,9 @@
 - [Can each user connect their own Paperless-ngx account?](#can-each-user-connect-their-own-paperless-ngx-account)
 - [Does deleting a warranty or claim delete my documents from Paperless-ngx?](#does-deleting-a-warranty-or-claim-delete-my-documents-from-paperless-ngx)
 - [Can I export everything, files included, as one archive?](#can-i-export-everything-files-included-as-one-archive)
+- [Can Warracker fill in a warranty from a photo of the invoice?](#can-warracker-fill-in-a-warranty-from-a-photo-of-the-invoice)
+- [How do QR code labels work?](#how-do-qr-code-labels-work)
+- [What happens if I import warranties I already have?](#what-happens-if-i-import-warranties-i-already-have)
 - [My CSV import fails or imports nothing — what does the file need?](#my-csv-import-fails-or-imports-nothing--what-does-the-file-need)
 - [Can I set the expiration date directly instead of a duration?](#can-i-set-the-expiration-date-directly-instead-of-a-duration)
 - [What happens on the day a warranty expires?](#what-happens-on-the-day-a-warranty-expires)
@@ -84,6 +87,18 @@ No. Warracker never deletes anything from Paperless-ngx. Deleting a warranty or 
 ## Can I export everything, files included, as one archive?
 
 Yes, for your own warranties. **Data → Backup ZIP** downloads a ZIP with the warranty CSV, local document files, and restore metadata. **Data → Import** can restore that ZIP. It is not a full instance backup, and Paperless-ngx originals stay in Paperless-ngx. A full backup is still a database dump plus a copy of the uploads folder. See [Backup and Restore](Backup-and-Restore).
+
+## Can Warracker fill in a warranty from a photo of the invoice?
+
+Yes, since 1.1.0. In the Add Warranty form, **Scan invoice** at the top of the first tab reads an invoice image or PDF (up to 5 pages) with OCR on your own server, shows a review step with confidence indicators and a line-item picker for multi-item receipts, then pre-fills the product, vendor, purchase date, price, currency, model, and serial. The scanned file is attached as the invoice document. Warranty duration stays manual, and nothing is saved until you confirm. The Docker image includes all 21 OCR language packs; non-Docker installs need Tesseract and Poppler, and the scan buttons hide when OCR is unavailable. See the [User Guide](User-Guide#scan-the-invoice-first-ocr) and [Configuration](Configuration#invoice-ocr).
+
+## How do QR code labels work?
+
+Every warranty has a QR code in its card menu under **Show QR code**, with **Copy link** and **Download PNG** for printing a label for the product or its box. Scanning the label opens that warranty after sign-in, in the edit form for owners and admins and in the read-only notes view for other Global view users. On a home network the link uses the address you reached Warracker on, so LAN scans work. The **Scan QR** button in the warranties header scans a label with the camera, or from an uploaded image, without leaving the page; camera scanning needs a browser with `BarcodeDetector` support such as Chrome or Edge. See the [User Guide](User-Guide#-exporting-one-warranty-and-qr-codes).
+
+## What happens if I import warranties I already have?
+
+Since 1.1.0, CSV and Backup ZIP imports preview the file first. Rows that match an existing warranty, or repeat inside the file, open a **Resolve duplicate warranties** step showing existing and incoming side by side. For each duplicate you can keep the existing warranty, overwrite it, choose individual fields from either side, or keep both as a copy, and bulk buttons apply one choice to all duplicates. Nothing is written until you confirm. See [duplicate detection on import](User-Guide#duplicate-detection-on-import).
 
 ## My CSV import fails or imports nothing — what does the file need?
 

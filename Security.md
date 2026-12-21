@@ -42,7 +42,7 @@ Warracker stores passwords hashed with bcrypt and enforces a password policy, bu
 
 ## Think before enabling Global View
 
-Global View lets every user see every warranty, including downloading other users' invoices, manuals, and photos. That is intentional for family and team instances — but only enable it when you actually want that sharing. If only admins should see everything, use **Global View Admin Only** instead. Claim documents and "other documents" are never shared through the global view, even when it is on. See [Authentication](Authentication).
+Global View lets every user see every warranty, including downloading other users' invoices, manuals, and photos. That is intentional for family and team instances, but only enable it when you actually want that sharing. If only admins should see everything, use **Global View Admin Only** instead. Claim documents and "other documents" are never shared through the global view, even when it is on. Global view is read-only for non-owners: since 1.1.0 they cannot add team notes or see claim records on other users' warranties, and exports of other users' warranties leave private documents and claims out. See [Authentication](Authentication).
 
 ## Keep a second admin, and back up
 
@@ -53,6 +53,8 @@ A second admin account is your recovery path if the first admin is locked out (p
 - Login tokens expire after 24 hours; sessions time out after 1 hour of inactivity.
 - Uploaded files are never served publicly — every file download checks that you are logged in and allowed to see that file (owner or admin, plus global-view rules for shared document types).
 - Database queries are parameterized throughout, and user input is escaped in the interface, so the usual injection and scripting paths are closed.
+- Password verification, registration, and password reset are rate limited, and login tokens must carry the full claim set, so logout and password changes reliably revoke sessions (1.1.0).
+- Paperless-ngx document ownership is strict by default since 1.1.0: a user cannot claim an unclaimed pre-existing Paperless document by ID. Admins running a trusted shared Paperless instance can relax **Restrict Pre-Existing Documents to Admins** in Settings.
 - The About page checks GitHub for newer releases — that is the app's only outbound call; your warranty data never leaves your server.
 
 ## Reporting a vulnerability

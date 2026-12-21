@@ -294,7 +294,9 @@ you can see in the app.
 
 **Show QR code** in the same menu opens the warranty's QR code. It
 links straight to that warranty, so scanning it with a phone opens
-the warranty after sign-in. The modal also offers **Copy link** and
+the warranty after sign-in. Owners and admins land in the edit form;
+other users viewing under Global view land in the read-only notes
+view, matching what they are allowed to change. The modal also offers **Copy link** and
 **Download PNG**, handy for printing a label for the product or its
 box. On a home network, the link uses the address you reached
 Warracker on, so phone scans over your LAN work without extra
@@ -515,10 +517,11 @@ relink them during import when the importing user is allowed to link
 those documents.
 
 To restore a Backup ZIP, use **Data → Import** and choose the ZIP
-file. Warracker creates new warranties for the importing user. It does
-not overwrite existing warranties. If a product name and purchase date
-already exist, the imported warranty gets a suffix such as `(1)`,
-matching CSV import behavior. Import restores tags, serial numbers,
+file. Warracker creates new warranties for the importing user. If a
+product name and purchase date already exist, the
+[duplicate resolution step](#duplicate-detection-on-import) asks how
+to handle each match before anything is written, so nothing is
+overwritten or copied without your choice. Import restores tags, serial numbers,
 archived and voided state, local documents, claims, and claim
 documents. Documents or Paperless links that cannot be restored are
 reported as skipped.
@@ -549,9 +552,9 @@ duplicates go straight through with no extra clicks.
 
 ![Resolve duplicate warranties on mobile](https://raw.githubusercontent.com/wiki/sassanix/Warracker/images/import-duplicates-mobile.png)
 
-Note that this replaces the old behavior described above for Backup
-ZIP restores: matching warranties are now resolved interactively
-instead of always getting a suffix.
+This applies to Backup ZIP restores too: matching warranties are
+resolved interactively instead of always getting a suffix, which was
+the behavior before 1.1.0.
 
 ### Import field reference
 
